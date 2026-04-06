@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var h = document.documentElement;
+          if (localStorage.getItem("theme") === "light") {
+            h.classList.remove("dark");
+            h.classList.add("light");
+          } else {
+            h.classList.remove("light");
+            h.classList.add("dark");
+          }
+        } catch (e) {
+          document.documentElement.classList.remove("light");
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      name="description"
+      content="Abdel Rahman Dradkh — software engineer. Portfolio, projects, and contact."
+    />
+    <title>Abdel Rahman Dradkh | Precision Engineering</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="selection:bg-tertiary/30 selection:text-tertiary">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="fixed top-0 z-50 w-full bg-surface/80 backdrop-blur-xl">
+      <nav
+        class="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-8"
+        aria-label="Primary"
+      >
+        <a
+          class="nav-link-brand shrink-0 text-xl font-bold tracking-tight text-primary transition-[color,text-shadow] duration-200"
+          href="#home"
+          data-section-nav
+          >Abdel Rahman Dradkh</a
+        >
+        <div
+          class="hidden items-center gap-8 font-headline text-sm tracking-wide md:flex"
+        >
+          <a class="nav-link" href="#home" data-section-nav>Home</a>
+          <a class="nav-link" href="#about" data-section-nav>About</a>
+          <a class="nav-link" href="#projects" data-section-nav>Projects</a>
+          <a class="nav-link" href="#experience" data-section-nav>Experience</a>
+          <a class="nav-link" href="#expertise" data-section-nav>Expertise</a>
+          <a class="nav-link" href="#contact" data-section-nav>Contact</a>
+        </div>
+        <div class="flex items-center gap-3 sm:gap-4">
+          <button
+            class="theme-toggle focus-ring inline-flex items-center gap-2 rounded-full border border-outline-variant/15 bg-surface-variant/40 px-3 py-1.5 font-label text-xs font-medium text-on-surface backdrop-blur-md transition-colors hover:border-primary/25 hover:bg-surface-container-high/80"
+            type="button"
+            id="theme-toggle"
+            aria-label="Switch theme"
+          >
+            <span
+              class="material-symbols-outlined text-base text-tertiary"
+              id="theme-toggle-icon"
+              aria-hidden="true"
+              >light_mode</span
+            >
+            <span id="theme-toggle-label">Light</span>
+          </button>
+          <button
+            class="focus-ring inline-flex rounded-md p-2 text-primary hover:bg-surface-container-high md:hidden"
+            type="button"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span
+              class="material-symbols-outlined"
+              id="nav-menu-icon"
+              aria-hidden="true"
+              >menu</span
+            >
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+        </div>
+      </nav>
+      <div
+        class="hidden border-t border-outline-variant/10 bg-surface/95 backdrop-blur-md md:hidden"
+        id="mobile-nav"
+        role="navigation"
+        aria-label="Mobile sections"
+      >
+        <div class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-8">
+          <a class="nav-link py-3 text-base" href="#home" data-section-nav>Home</a>
+          <a class="nav-link py-3 text-base" href="#about" data-section-nav>About</a>
+          <a class="nav-link py-3 text-base" href="#projects" data-section-nav>Projects</a>
+          <a class="nav-link py-3 text-base" href="#experience" data-section-nav>Experience</a>
+          <a class="nav-link py-3 text-base" href="#expertise" data-section-nav>Expertise</a>
+          <a class="nav-link py-3 text-base" href="#contact" data-section-nav>Contact</a>
+        </div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section
+        class="relative flex min-h-screen scroll-mt-20 items-center overflow-hidden bg-surface pt-20"
+        id="home"
+        aria-labelledby="hero-heading"
+      >
+        <div class="pointer-events-none absolute inset-0 opacity-10">
+          <div
+            class="absolute left-1/4 top-1/4 h-96 w-96 rounded-full bg-primary/20 blur-[120px]"
+          ></div>
+          <div
+            class="absolute bottom-1/4 right-1/4 h-96 w-96 rounded-full bg-tertiary/10 blur-[120px]"
+          ></div>
+        </div>
+        <div
+          class="mx-auto flex w-full max-w-7xl flex-col items-center justify-center gap-12 px-4 sm:px-8"
+        >
+          <div class="mx-auto text-center">
+            <span
+              class="mb-6 inline-block rounded-full bg-surface-container-high px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-tertiary"
+              >Software Engineer</span
+            >
+            <h1
+              class="mb-8 text-5xl font-extrabold leading-[1.1] tracking-tight text-on-surface sm:text-6xl md:text-8xl"
+              id="hero-heading"
+            >
+              Abdel Rahman <span class="text-primary">Dradkh</span>
+            </h1>
+            <p
+              class="mx-auto mb-10 max-w-2xl text-center text-lg font-light leading-relaxed text-on-surface-variant sm:text-xl md:text-2xl"
+            >
+              Mentoring teams, building startups, delivering
+              <span class="font-normal text-on-surface"
+                >full-stack quality</span
+              >
+              through precise engineering and architectural vision.
+            </p>
+            <div class="flex flex-wrap justify-center gap-5">
+              <a
+                class="hero-btn hero-btn--primary focus-ring"
+                href="#projects"
+                aria-label="View portfolio projects section"
+                >View projects
+                <span
+                  class="material-symbols-outlined text-base opacity-90"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                ></a
+              >
+              <a class="hero-btn hero-btn--secondary focus-ring" href="#contact"
+                >Contact</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="relative bg-surface-container-low py-24 sm:py-32"
+        id="about"
+        aria-labelledby="about-heading"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-8">
+          <div
+            class="grid grid-cols-1 items-start gap-16 md:grid-cols-2 md:gap-24"
+          >
+            <div>
+              <h2
+                class="mb-8 text-3xl font-bold tracking-tight text-on-surface sm:text-4xl"
+                id="about-heading"
+              >
+                About me
+              </h2>
+              <div
+                class="space-y-6 text-lg leading-relaxed text-on-surface-variant"
+              >
+                <p>
+                  With over seven years of experience in the engineering
+                  trenches, I’ve navigated the evolution from monolithic
+                  architectures to scalable microservices. My focus lies at the
+                  intersection of high-performance code and human-centric
+                  mentoring.
+                </p>
+                <p>
+                  I thrive in the startup ecosystem, where rapid iteration meets
+                  the necessity for robust, production-grade systems. I don't
+                  just ship features; I architect foundations that allow teams
+                  to scale without technical debt.
+                </p>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-8">
+              <div
+                class="about-stat-card rounded-2xl bg-surface-container-highest p-8"
+              >
+                <div class="mb-2 text-5xl font-black text-tertiary">7+</div>
+                <div
+                  class="text-xs font-medium uppercase tracking-widest text-on-surface"
+                >
+                  Years Experience
+                </div>
+              </div>
+              <div
+                class="about-stat-card rounded-2xl bg-surface-container-highest p-8"
+              >
+                <div class="mb-2 text-5xl font-black text-primary">15+</div>
+                <div
+                  class="text-xs font-medium uppercase tracking-widest text-on-surface"
+                >
+                  Apps Launched
+                </div>
+              </div>
+              <div
+                class="about-stat-card group col-span-2 flex items-center justify-between rounded-2xl bg-surface-container-highest p-8"
+              >
+                <div>
+                  <div
+                    class="mb-1 text-2xl font-bold text-on-surface transition-colors group-hover:text-tertiary"
+                  >
+                    Team Mentorship
+                  </div>
+                  <div class="text-sm text-on-surface-variant">
+                    Empowering engineers via TDD and CI/CD
+                  </div>
+                </div>
+                <span
+                  class="material-symbols-outlined text-4xl text-outline-variant/30 transition-colors group-hover:text-tertiary/50"
+                  aria-hidden="true"
+                  >groups</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="bg-surface py-24 sm:py-32"
+        id="projects"
+        aria-labelledby="projects-heading"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-8">
+          <div class="mb-16">
+            <h2
+              class="text-4xl font-bold tracking-tight text-on-surface sm:text-5xl"
+              id="projects-heading"
+            >
+              Selected Systems
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 gap-8 md:grid-cols-12">
+            <a
+              href="https://github.com/Abed-Dradkh/Movie-App"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group block cursor-pointer no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface md:col-span-8"
+              aria-label="Movie App — open repository on GitHub"
+            >
+              <div
+                class="relative h-[380px] overflow-hidden rounded-3xl border border-outline-variant/15 bg-surface-container-high shadow-sm transition-all duration-500 hover:shadow-2xl hover:shadow-primary/10 dark:border-transparent dark:shadow-none dark:hover:shadow-primary/5 sm:h-[500px]"
+              >
+                <img
+                  alt="Movie App project preview"
+                  class="h-full w-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-105"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfugz4-uT1PE3mtOr73qJGyYYsHu377IMxyzmWgZDF64Qf1jIsqUZk5w3QeCmBV7-hGsRJc-vbt5czbCBUSt_hDV9sAAMbLWjC8GLKUgTra1Yp69mepyIEd5gXkStLP6P_DE1464u0rSTXsyxF3aJvPfCrUZIn8eJoBQutTNYI8WLgy5hmWzSVQZEF5qlappu8S4aX_qzSI2-1LJBx92r86PG6xh1SIx28tdPmMC6KCZsw0NFcqRfDcEfWVG3UkPeo6k6gFnJImew"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest from-25% via-surface-container-lowest/40 via-55% to-transparent dark:from-0% dark:from-surface-container-lowest dark:via-transparent"
+                ></div>
+                <div class="absolute bottom-0 left-0 w-full p-8 sm:p-12">
+                  <div class="mb-6 flex flex-wrap gap-3">
+                    <span
+                      class="rounded-full bg-primary/10 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-primary"
+                      >Flutter</span
+                    >
+                    <span
+                      class="rounded-full bg-primary/10 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-primary"
+                      >Firebase</span
+                    >
+                  </div>
+                  <h3
+                    class="mb-4 text-3xl font-bold text-on-surface sm:text-4xl"
+                  >
+                    Movie App
+                  </h3>
+                  <p class="mb-6 max-w-lg text-lg text-on-surface-variant">
+                    Open-source movie discovery app engineered for performance
+                    and fluid UI/UX.
+                  </p>
+                  <div class="flex items-center gap-4">
+                    <span
+                      class="flex items-center gap-2 font-bold text-tertiary transition-transform group-hover:translate-x-2"
+                    >
+                      Explore Codebase
+                      <span class="material-symbols-outlined" aria-hidden="true"
+                        >north_east</span
+                      >
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </a>
+            <div class="flex flex-col gap-8 md:col-span-4">
+              <a
+                href="https://github.com/Abed-Dradkh/ecommerceApp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group block no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                aria-label="ShopWave — open repository on GitHub"
+              >
+                <div
+                  class="group relative h-[220px] overflow-hidden rounded-3xl border border-outline-variant/15 bg-surface-container-high p-8 shadow-sm transition-colors hover:bg-surface-bright dark:border-transparent dark:shadow-none sm:h-[234px]"
+                >
+                  <div class="relative z-10">
+                    <h4 class="mb-2 text-2xl font-bold text-on-surface">
+                      ShopWave
+                    </h4>
+                    <p class="text-sm text-on-surface-variant">
+                      Next.js e-commerce starter with catalog, cart, and
+                      light/dark mode.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-2">
+                      <span
+                        class="rounded border border-primary/20 px-2 py-0.5 text-[10px] text-primary/60"
+                        >Next.js</span
+                      >
+                      <span
+                        class="rounded border border-primary/20 px-2 py-0.5 text-[10px] text-primary/60"
+                        >Tailwind</span
+                      >
+                    </div>
+                  </div>
+                  <span
+                    class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-surface opacity-[0.07] transition-opacity group-hover:opacity-[0.12] dark:opacity-[0.03] dark:group-hover:opacity-[0.07]"
+                    aria-hidden="true"
+                    >storefront</span
+                  >
+                </div>
+              </a>
+              <div
+                class="group relative h-[220px] overflow-hidden rounded-3xl border border-outline-variant/20 bg-surface-container-low p-8 shadow-sm transition-all hover:border-tertiary/30 dark:border-outline-variant/10 dark:shadow-none sm:h-[234px]"
+              >
+                <div class="relative z-10">
+                  <h4 class="mb-2 text-2xl font-bold text-on-surface">
+                    Real-time Backend
+                  </h4>
+                  <p class="text-sm text-on-surface-variant">
+                    Python/Flask engine with Redis caching layer.
+                  </p>
+                  <div class="mt-8 flex flex-wrap gap-2">
+                    <span
+                      class="rounded border border-tertiary/20 px-2 py-0.5 text-[10px] text-tertiary/60"
+                      >Redis</span
+                    >
+                    <span
+                      class="rounded border border-tertiary/20 px-2 py-0.5 text-[10px] text-tertiary/60"
+                      >Python</span
+                    >
+                  </div>
+                </div>
+                <span
+                  class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-surface opacity-[0.07] transition-opacity group-hover:opacity-[0.12] dark:opacity-[0.03] dark:group-hover:opacity-[0.07]"
+                  aria-hidden="true"
+                  >database</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="bg-surface-container-low py-24 sm:py-32"
+        id="experience"
+        aria-labelledby="experience-heading"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-8">
+          <h2
+            class="mb-16 text-center text-4xl font-bold tracking-tight text-on-surface sm:text-5xl md:mb-20"
+            id="experience-heading"
+          >
+            Engineering Journey
+          </h2>
+          <div class="relative mx-auto max-w-4xl">
+            <div
+              class="absolute bottom-0 left-0 top-0 w-px bg-outline-variant opacity-20 md:left-1/2 md:-translate-x-px"
+            ></div>
+            <div class="space-y-20 md:space-y-24">
+              <div
+                class="relative flex flex-col items-center justify-between md:flex-row"
+              >
+                <div
+                  class="mb-8 w-full pl-6 text-left md:mb-0 md:w-[45%] md:pl-0 md:text-right"
+                >
+                  <h3 class="text-2xl font-bold text-on-surface">
+                    Software Engineer
+                  </h3>
+                  <div class="mb-3 font-medium text-tertiary">
+                    Startup companies
+                  </div>
+                  <p class="leading-relaxed text-on-surface-variant">
+                    Freelance work with startups—shipping product, tightening
+                    architecture, and mentoring teams to boost delivery and
+                    growth.
+                  </p>
+                </div>
+                <div
+                  class="absolute left-0 top-6 z-10 h-4 w-4 -translate-x-1/2 rounded-full bg-tertiary shadow-[0_0_15px_rgba(230,197,41,0.5)] md:left-1/2 md:top-auto md:translate-x-[-50%]"
+                ></div>
+                <div class="w-full pl-6 md:w-[45%] md:pl-0">
+                  <span
+                    class="text-xs font-bold uppercase tracking-widest text-outline"
+                    >2021 — Present</span
+                  >
+                </div>
+              </div>
+              <div
+                class="relative flex flex-col items-center justify-between md:flex-row-reverse"
+              >
+                <div class="mb-8 w-full pl-6 text-left md:mb-0 md:w-[45%]">
+                  <h3 class="text-2xl font-bold text-on-surface">
+                    Full-Stack Developer
+                  </h3>
+                  <div class="mb-3 font-medium text-primary">
+                    Multiple agencies
+                  </div>
+                  <p class="leading-relaxed text-on-surface-variant">
+                    Delivered cross-platform projects with Flutter and React
+                    for multiple agencies, taught students, and mentored junior
+                    developers in TDD practices.
+                  </p>
+                </div>
+                <div
+                  class="absolute left-0 top-6 z-10 h-4 w-4 -translate-x-1/2 rounded-full bg-primary md:left-1/2 md:top-auto md:translate-x-[-50%]"
+                ></div>
+                <div
+                  class="w-full pl-6 text-left md:w-[45%] md:pr-0 md:text-right"
+                >
+                  <span
+                    class="text-xs font-bold uppercase tracking-widest text-outline"
+                    >2018 — 2021</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="expertise-section scroll-mt-20 bg-surface py-24 sm:py-32"
+        id="expertise"
+        aria-labelledby="expertise-heading"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-8">
+          <div class="expertise-header mb-16 md:mb-20">
+            <h2
+              class="mb-4 text-4xl font-bold tracking-tight text-on-surface sm:text-5xl"
+              id="expertise-heading"
+            >
+              Technical Expertise
+            </h2>
+            <div
+              class="expertise-accent h-1 w-24 origin-left rounded-full bg-tertiary shadow-[0_0_20px_rgba(230,197,41,0.35)]"
+              role="presentation"
+            ></div>
+          </div>
+          <div class="expertise-grid grid grid-cols-1 gap-12 md:grid-cols-3">
+            <div class="expertise-column space-y-6" style="--ec: 0">
+              <h3
+                class="border-b border-outline-variant/20 pb-4 text-lg font-bold uppercase tracking-widest text-on-surface"
+              >
+                Mobile &amp; Web
+              </h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/flutter/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Flutter
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/dart/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Dart
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/nextdotjs/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Next.js
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/react/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  React
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/vite/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Vite
+                </span>
+              </div>
+            </div>
+            <div class="expertise-column space-y-6" style="--ec: 1">
+              <h3
+                class="border-b border-outline-variant/20 pb-4 text-lg font-bold uppercase tracking-widest text-on-surface"
+              >
+                Backend &amp; Data
+              </h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/python/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Python
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/flask/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Flask
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/openjdk/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Java
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/postgresql/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  PostgreSQL
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/redis/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Redis
+                </span>
+              </div>
+            </div>
+            <div class="expertise-column space-y-6" style="--ec: 2">
+              <h3
+                class="border-b border-outline-variant/20 pb-4 text-lg font-bold uppercase tracking-widest text-on-surface"
+              >
+                Practices
+              </h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/githubactions/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  CI/CD
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/vitest/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  TDD
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/googlecloud/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Cloud Architecture
+                </span>
+                <span class="skill-tag">
+                  <img
+                    class="skill-tag__icon"
+                    src="https://cdn.simpleicons.org/docker/abb9d2"
+                    width="20"
+                    height="20"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  Microservices
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="scroll-mt-20 bg-surface-container-low py-24 sm:py-32"
+        id="contact"
+        aria-labelledby="contact-heading"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-8">
+          <div class="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-20">
+            <div class="flex flex-col justify-center">
+              <h2
+                class="mb-4 text-4xl font-bold tracking-tight text-on-surface sm:text-5xl"
+                id="contact-heading"
+              >
+                Build the future together.
+              </h2>
+              <div
+                class="mb-10 h-1 w-20 rounded-full bg-tertiary/90"
+                role="presentation"
+              ></div>
+              <p
+                class="mb-10 max-w-xl text-lg font-light leading-relaxed text-on-surface-variant sm:text-xl"
+              >
+                Open to new opportunities, technical consultations, or
+                architectural reviews.
+              </p>
+              <div class="flex flex-col gap-4">
+                <button
+                  class="contact-info-btn contact-info-row group flex w-full items-center gap-5 rounded-2xl border border-outline-variant/15 bg-surface/40 px-5 py-4 text-left backdrop-blur-sm transition-all duration-300 hover:border-primary/25 hover:bg-surface-container-high/60"
+                  type="button"
+                  data-copy="abed.dradkh@gmail.com"
+                  aria-label="Copy email address to clipboard"
+                >
+                  <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-outline-variant/10 bg-surface-container-highest text-primary transition-colors group-hover:border-tertiary/30 group-hover:text-tertiary"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[22px]"
+                      aria-hidden="true"
+                      >alternate_email</span
+                    >
+                  </div>
+                  <div
+                    class="min-w-0 flex-1 text-base font-medium text-on-surface sm:text-lg"
+                  >
+                    abed.dradkh@gmail.com
+                  </div>
+                  <span
+                    class="material-symbols-outlined shrink-0 text-lg text-on-surface-variant/50 group-hover:text-tertiary/80"
+                    aria-hidden="true"
+                    >content_copy</span
+                  >
+                </button>
+                <button
+                  class="contact-info-btn contact-info-row group flex w-full items-center gap-5 rounded-2xl border border-outline-variant/15 bg-surface/40 px-5 py-4 text-left backdrop-blur-sm transition-all duration-300 hover:border-primary/25 hover:bg-surface-container-high/60"
+                  type="button"
+                  data-copy="+968 92874409"
+                  aria-label="Copy phone number to clipboard"
+                >
+                  <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-outline-variant/10 bg-surface-container-highest text-primary transition-colors group-hover:border-tertiary/30 group-hover:text-tertiary"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[22px]"
+                      aria-hidden="true"
+                      >call</span
+                    >
+                  </div>
+                  <div
+                    class="min-w-0 flex-1 text-base font-medium text-on-surface sm:text-lg"
+                  >
+                    +968 92874409
+                  </div>
+                  <span
+                    class="material-symbols-outlined shrink-0 text-lg text-on-surface-variant/50 group-hover:text-tertiary/80"
+                    aria-hidden="true"
+                    >content_copy</span
+                  >
+                </button>
+                <button
+                  class="contact-info-btn contact-info-row group flex w-full items-center gap-5 rounded-2xl border border-outline-variant/15 bg-surface/40 px-5 py-4 text-left backdrop-blur-sm transition-all duration-300 hover:border-primary/25 hover:bg-surface-container-high/60"
+                  type="button"
+                  data-copy="Muscat, Oman"
+                  aria-label="Copy location to clipboard"
+                >
+                  <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-outline-variant/10 bg-surface-container-highest text-primary transition-colors group-hover:border-tertiary/30 group-hover:text-tertiary"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[22px]"
+                      aria-hidden="true"
+                      >location_on</span
+                    >
+                  </div>
+                  <div
+                    class="min-w-0 flex-1 text-base font-medium text-on-surface sm:text-lg"
+                  >
+                    Muscat, Oman
+                  </div>
+                  <span
+                    class="material-symbols-outlined shrink-0 text-lg text-on-surface-variant/50 group-hover:text-tertiary/80"
+                    aria-hidden="true"
+                    >content_copy</span
+                  >
+                </button>
+              </div>
+            </div>
+            <div
+              class="contact-form-card rounded-3xl border border-outline-variant/15 bg-surface-container-highest/90 p-8 shadow-[0_4px_32px_-8px_rgba(0,0,0,0.45),0_16px_48px_-16px_rgba(190,198,224,0.06)] backdrop-blur-sm sm:p-10"
+            >
+              <p
+                class="mb-8 font-label text-xs font-semibold uppercase tracking-[0.12em] text-on-surface-variant"
+              >
+                Send a message
+              </p>
+              <form class="space-y-7" id="contact-form" novalidate>
+                <div class="space-y-2.5">
+                  <label class="contact-label" for="contact-name">Name</label>
+                  <input
+                    class="contact-field"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your name"
+                    type="text"
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="space-y-2.5">
+                  <label class="contact-label" for="contact-email">Email</label>
+                  <input
+                    class="contact-field"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    type="email"
+                    autocomplete="email"
+                  />
+                </div>
+                <div class="space-y-2.5">
+                  <label class="contact-label" for="contact-message"
+                    >Message</label
+                  >
+                  <textarea
+                    class="contact-field contact-field--area"
+                    id="contact-message"
+                    name="message"
+                    placeholder="Tell me about your project…"
+                    rows="4"
+                  ></textarea>
+                </div>
+                <button
+                  class="contact-submit focus-ring mt-2 w-full"
+                  type="submit"
+                >
+                  Send message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-surface">
+      <div
+        class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-12 sm:px-8 md:flex-row"
+      >
+        <div class="text-lg font-black text-primary">Abed Dradkh</div>
+        <div
+          class="text-center text-xs uppercase tracking-widest text-primary/50 font-body"
+        >
+          © 2026 Abdel Rahman Dradkh. Engineered for Precision.
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+          <a
+            class="footer-link text-xs uppercase tracking-widest text-primary/50 transition-colors hover:text-tertiary"
+            href="https://github.com/Abed-Dradkh"
+            rel="noopener noreferrer"
+            target="_blank"
+            >GitHub</a
+          >
+          <a
+            class="footer-link text-xs uppercase tracking-widest text-primary/50 transition-colors hover:text-tertiary"
+            href="https://www.linkedin.com/in/abed-dradkh-41a877222/"
+            rel="noopener noreferrer"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+    <div
+      class="toast"
+      id="toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      aria-hidden="true"
+    >
+      Copied to clipboard
+    </div>
+  </body>
+</html>
