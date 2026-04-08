@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2df",
+                    "surface-container-low": "#f5f3f0",
+                    "on-primary-container": "#0a0400",
+                    "on-secondary-fixed": "#221a10",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#dfc29f",
+                    "on-primary-fixed-variant": "#574329",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d1c4b9",
+                    "surface-bright": "#fbf9f6",
+                    "surface": "#fbf9f6",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed-dim": "#b9c8dc",
+                    "primary": "#715b3e",
+                    "secondary": "#685c4f",
+                    "on-surface-variant": "#4d453c",
+                    "secondary-fixed": "#f1e0ce",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#515f71",
+                    "on-tertiary-fixed-variant": "#3a4858",
+                    "secondary-container": "#f1e0ce",
+                    "surface-tint": "#715b3e",
+                    "surface-container-high": "#eae8e5",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#30312f",
+                    "tertiary-container": "#6a788a",
+                    "tertiary-fixed": "#d5e4f8",
+                    "secondary-fixed-dim": "#d4c4b3",
+                    "inverse-on-surface": "#f2f0ed",
+                    "outline": "#7f756b",
+                    "on-tertiary-fixed": "#0e1d2b",
+                    "surface-dim": "#dbdad7",
+                    "on-primary-fixed": "#281903",
+                    "on-secondary-container": "#6f6255",
+                    "primary-fixed": "#fcdeba",
+                    "on-surface": "#1b1c1a",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#dfc29f",
+                    "surface-container": "#efeeeb",
+                    "primary-container": "#8b7355",
+                    "surface-container-highest": "#e4e2df",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f6",
+                    "on-secondary-fixed-variant": "#504538"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f5f2; /* User specified override for light mode */
+        }
+        h1, h2, h3 {
+            font-family: 'Noto Serif', serif;
+        }
+        .text-ink { color: #1C1C1C; }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 backdrop-blur-xl dark:bg-[#1C1C1C]/80">
+<div class="flex justify-between items-center px-8 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-semibold tracking-[-0.02em] text-[#1C1C1C] dark:text-[#fbf9f6] font-['Noto_Serif']">
+                Atelier Meridian
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Collections</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Archives</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Editorial</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300 font-['Noto_Serif'] tracking-tight" href="#">Atelier</a>
+</div>
+<div class="flex items-center gap-6 text-[#715b3e] dark:text-[#8B7355]">
+<button class="hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300 relative">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-[1440px] mx-auto min-h-screen">
+<header class="mb-16">
+<h1 class="text-4xl md:text-5xl font-light tracking-tight text-ink mb-2">Your Curated Selection</h1>
+<p class="text-on-surface-variant font-body tracking-wide label-sm uppercase text-[10px] opacity-70">2 Items in Atelier Basket</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Line Items -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Item 1 -->
+<div class="group flex flex-col md:flex-row gap-8 pb-12 border-b border-outline-variant/30 transition-all duration-300">
+<div class="w-full md:w-48 aspect-[3/4] overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a premium long camel-colored merino wool coat with clean tailoring against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApp2o6Z7RkSHb5tlVwPJ7EblaHFsm7R9McwLw_0cSnXh6LQ8KEKoQeOFPDowmSKiaPC4JKj0oQTpCMNMmsF44jks3Re-zqWXu0B3-rCwmGmP5x5a8Xb7XNZV7VKUcpFDvp3y0eqz78H9q5q3Ru-TWR4TnA8Jq7eIKW-yZqBvYLeLB-_t0vm56nb-1TS0WvHu2kHVB9xXM589lS5qxGrWeRCHwx1GeZ5LLsILk0L835EPd0O0KklpAbC-rALsYuEV8tMmH1ygGPBS0n"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div class="space-y-4">
+<div class="flex justify-between items-start">
+<h3 class="text-2xl text-ink font-light">Merino Wool Overcoat</h3>
+<p class="text-xl font-medium text-ink">$1,450</p>
+</div>
+<div class="flex flex-wrap gap-6 text-sm text-on-surface-variant">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest opacity-60 mb-1">Color</span>
+<span class="text-ink">Oatmeal Heather</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest opacity-60 mb-1">Size</span>
+<span class="text-ink">EU 48 / M</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center border border-outline-variant/40 rounded-full px-4 py-2 gap-6 bg-surface-container-lowest">
+<button class="text-on-surface-variant hover:text-ink transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="text-sm font-medium w-4 text-center">1</span>
+<button class="text-on-surface-variant hover:text-ink transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant hover:text-error transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="delete">delete</span>
+                                Remove Item
+                            </button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group flex flex-col md:flex-row gap-8 pb-12 border-b border-outline-variant/30 transition-all duration-300">
+<div class="w-full md:w-48 aspect-[3/4] overflow-hidden bg-surface-container rounded-sm">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Luxury thick-knit cashmere scarf in charcoal grey folded neatly on a textured linen surface with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUU5Jjxumo3tggiT7HTIsrRVlbOkj8cqyFeaTE149x_N-X8HgMKSssz67kbHoZy3Jdem8gRWaEC3_kGE8Bjzdmu-oZHrr40CDICuvd7Bz5U-PXZJnCBKjrFqUfOltSFkKaj1_AdnWAVy37jITsZhtOZLCSbnFzsayLzukch6l5n-GuLtloe65YRmEKa87mNJK_pw7JncA_p4CcNX7RoxrYJPhL1jlvRmkGK2PbWyVxFunOCXlJizHdhx40RskrLtBADo147uofeNhc"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-2">
+<div class="space-y-4">
+<div class="flex justify-between items-start">
+<h3 class="text-2xl text-ink font-light">Heritage Cashmere Scarf</h3>
+<p class="text-xl font-medium text-ink">$380</p>
+</div>
+<div class="flex flex-wrap gap-6 text-sm text-on-surface-variant">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest opacity-60 mb-1">Color</span>
+<span class="text-ink">Slate Grey</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest opacity-60 mb-1">Material</span>
+<span class="text-ink">100% Cashmere</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-8">
+<div class="flex items-center border border-outline-variant/40 rounded-full px-4 py-2 gap-6 bg-surface-container-lowest">
+<button class="text-on-surface-variant hover:text-ink transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="text-sm font-medium w-4 text-center">1</span>
+<button class="text-on-surface-variant hover:text-ink transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant hover:text-error transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-base" data-icon="delete">delete</span>
+                                Remove Item
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-low p-10 md:p-12 sticky top-32 rounded-lg">
+<h2 class="text-2xl font-light text-ink mb-10">Order Summary</h2>
+<div class="space-y-6 mb-10">
+<div class="flex justify-between text-sm tracking-wide">
+<span class="text-on-surface-variant uppercase text-[10px] tracking-widest">Subtotal</span>
+<span class="text-ink font-medium">$1,830.00</span>
+</div>
+<div class="flex justify-between text-sm tracking-wide">
+<span class="text-on-surface-variant uppercase text-[10px] tracking-widest">Complimentary Shipping</span>
+<span class="text-primary font-medium italic">Included</span>
+</div>
+<div class="flex justify-between text-sm tracking-wide pt-6 border-t border-outline-variant/20">
+<span class="text-ink uppercase text-[11px] font-bold tracking-[0.2em]">Estimated Total</span>
+<span class="text-ink text-2xl font-semibold">$1,830.00</span>
+</div>
+</div>
+<button class="w-full bg-[#8B7355] text-white py-6 px-8 rounded-full text-xs font-bold uppercase tracking-[0.3em] hover:brightness-90 transition-all duration-300 shadow-xl shadow-primary-container/20 group">
+<span class="flex items-center justify-center gap-3">
+                            Proceed to Checkout
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</span>
+</button>
+<div class="mt-8 text-center">
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60 leading-relaxed">
+                            This is a preview—no order will be placed.
+                        </p>
+</div>
+<div class="mt-12 space-y-4">
+<div class="flex items-center gap-4 group cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="verified">verified</span>
+<span class="text-[10px] uppercase tracking-widest text-ink font-semibold">Atelier Quality Guarantee</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="lock">lock</span>
+<span class="text-[10px] uppercase tracking-widest text-ink font-semibold">Secure Encryption Standard</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Modal State (Simulated) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-[#1b1c1a]/40 backdrop-blur-md hidden">
+<div class="bg-surface-container-lowest max-w-lg w-full p-12 text-center rounded-xl shadow-2xl">
+<div class="w-20 h-20 bg-primary-container/10 text-primary rounded-full flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-4xl" data-icon="check_circle">check_circle</span>
+</div>
+<h2 class="text-3xl text-ink font-light mb-4">Selection Confirmed</h2>
+<p class="text-on-surface-variant leading-relaxed font-body mb-10">
+                Demonstration Complete - This is a portfolio preview. In a production environment, this would initiate our bespoke white-glove logistics flow.
+            </p>
+<button class="w-full py-5 border border-outline-variant text-[11px] font-bold uppercase tracking-[0.2em] hover:bg-ink hover:text-white transition-all duration-500">
+                Return to Gallery
+            </button>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-[#efeeeb] dark:bg-[#151515]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-bold text-[#1C1C1C] dark:text-[#fbf9f6] tracking-tight">Atelier Meridian</div>
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-xs leading-relaxed max-w-xs font-['Inter']">
+                    Crafting timeless silhouettes through sustainable artisan mastery. Designed for the modern collector.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#715b3e] dark:text-[#8B7355] font-['Inter'] text-sm tracking-widest uppercase font-bold">Explore</h4>
+<div class="flex flex-col gap-3">
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Shop</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Journal</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Sustainability</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#715b3e] dark:text-[#8B7355] font-['Inter'] text-sm tracking-widest uppercase font-bold">Assistance</h4>
+<div class="flex flex-col gap-3">
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Help</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Shipping</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm font-['Inter'] hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity" href="#">Returns</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-[#715b3e] dark:text-[#8B7355] font-['Inter'] text-sm tracking-widest uppercase font-bold">Newsletter</h4>
+<div class="relative group">
+<input class="w-full bg-transparent border-b border-outline-variant/50 py-3 text-[10px] tracking-widest focus:outline-none focus:border-primary transition-colors uppercase" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary">
+<span class="material-symbols-outlined text-lg" data-icon="east">east</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 max-w-[1920px] mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-[10px] font-['Inter'] tracking-widest uppercase">
+                © 2024 Atelier Meridian. Demonstration only—no real transactions.
+            </p>
+<div class="flex gap-8 text-[#715b3e]/70 dark:text-[#8B7355]/70 text-[10px] font-['Inter'] tracking-widest uppercase">
+<a class="hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Privacy</a>
+<a class="hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Terms</a>
+</div>
+</div>
+</footer>
+</body></html>

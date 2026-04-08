@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Atelier Meridian | The Art of Essentialism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#e4e2df",
+                      "surface-container-low": "#f5f3f0",
+                      "on-primary-container": "#0a0400",
+                      "on-secondary-fixed": "#221a10",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#dfc29f",
+                      "on-primary-fixed-variant": "#574329",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#d1c4b9",
+                      "surface-bright": "#fbf9f6",
+                      "surface": "#fbf9f6",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1b1c1a",
+                      "tertiary-fixed-dim": "#b9c8dc",
+                      "primary": "#715b3e",
+                      "secondary": "#685c4f",
+                      "on-surface-variant": "#4d453c",
+                      "secondary-fixed": "#f1e0ce",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "tertiary": "#515f71",
+                      "on-tertiary-fixed-variant": "#3a4858",
+                      "secondary-container": "#f1e0ce",
+                      "surface-tint": "#715b3e",
+                      "surface-container-high": "#eae8e5",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-surface": "#30312f",
+                      "tertiary-container": "#6a788a",
+                      "tertiary-fixed": "#d5e4f8",
+                      "secondary-fixed-dim": "#d4c4b3",
+                      "inverse-on-surface": "#f2f0ed",
+                      "outline": "#7f756b",
+                      "on-tertiary-fixed": "#0e1d2b",
+                      "surface-dim": "#dbdad7",
+                      "on-primary-fixed": "#281903",
+                      "on-secondary-container": "#6f6255",
+                      "primary-fixed": "#fcdeba",
+                      "on-surface": "#1b1c1a",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#dfc29f",
+                      "surface-container": "#efeeeb",
+                      "primary-container": "#8b7355",
+                      "surface-container-highest": "#e4e2df",
+                      "error": "#ba1a1a",
+                      "background": "#fbf9f6",
+                      "on-secondary-fixed-variant": "#504538"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Noto Serif"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.5rem;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 backdrop-blur-xl dark:bg-[#1C1C1C]/80">
+<div class="flex justify-between items-center px-8 py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-semibold tracking-[-0.02em] text-[#1C1C1C] dark:text-[#fbf9f6] font-['Noto_Serif'] tracking-tight">Atelier Meridian</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#1C1C1C] dark:text-[#fbf9f6] border-b border-[#715b3e] pb-1 font-['Noto_Serif'] tracking-tight hover:text-[#1C1C1C] transition-colors duration-300" href="#">Collections</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 font-['Noto_Serif'] tracking-tight hover:text-[#1C1C1C] transition-colors duration-300" href="#">Archives</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 font-['Noto_Serif'] tracking-tight hover:text-[#1C1C1C] transition-colors duration-300" href="#">Editorial</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 font-['Noto_Serif'] tracking-tight hover:text-[#1C1C1C] transition-colors duration-300" href="#">Atelier</a>
+</div>
+<div class="flex items-center gap-6 text-[#715b3e] dark:text-[#8B7355]">
+<button class="hover:text-[#1C1C1C] transition-transform active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:text-[#1C1C1C] transition-transform active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section: Signature Asymmetry -->
+<section class="relative min-h-screen flex items-center pt-24 px-8 md:px-20 bg-surface">
+<div class="grid grid-cols-1 md:grid-cols-12 w-full max-w-[1720px] mx-auto items-center gap-12 md:gap-0">
+<!-- Text Content (4 Columns) -->
+<div class="md:col-span-4 z-10 space-y-8">
+<h1 class="text-6xl md:text-8xl leading-[1.1] tracking-tight font-semibold text-on-surface">
+                        The Art of <br/><span class="italic font-normal">Essentialism</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-sm leading-relaxed">
+                        A curated dialogue between structure and fluidity. Elevated staples for the discerning modern silhouette.
+                    </p>
+<div class="pt-6">
+<button class="bg-primary-container text-white px-10 py-5 rounded-lg text-sm tracking-[0.1em] uppercase font-medium hover:opacity-90 transition-all shadow-lg shadow-primary-container/20">
+                            Shop Collection
+                        </button>
+</div>
+</div>
+<!-- Empty Column for Asymmetry -->
+<div class="hidden md:block md:col-span-1"></div>
+<!-- Hero Image (7 Columns) -->
+<div class="md:col-span-7 relative h-[614px] md:h-[870px]">
+<img alt="High-fashion portrait" class="w-full h-full object-cover rounded-xl shadow-2xl" data-alt="Editorial portrait of a woman in a structured beige wool coat against a minimalist architectural background with soft natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkwCRTwgQk7NpeDEsB3oMp-lkyvMsrrTtThT7wpPXLCoH37XEP0dH7jqU-9OXcNvvM0f1qWJlxETOR7EXN4chSShggS_Ez4TxhhqVLJCbYI3jeCPJc1zADH10hqfgUS6LeblHJoPVIuTqQOB9IpAbv0KbqLqgGlsxsng7pxWvDxeKP1eftyCBZ64ko_bzvEf-LLZraxiSI_tTYnGQQO-YeH1IOj0uK_sZ9vwC_fr5RTkQVMe4exWaTFPeBL6CbpU_0RQP0yLitjO_p"/>
+<!-- Subtle Floating Detail -->
+<div class="absolute -bottom-12 -left-12 hidden lg:block w-48 h-64 bg-surface-container-lowest p-4 shadow-xl rounded-lg">
+<img class="w-full h-full object-cover rounded" data-alt="Close up texture of fine merino wool fabric in a cream shade showing exquisite weave detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_P9hi52xUkoUeyBYzRR8gqdT9_kkY4FlA3kXqZA8mwOVrUTKoo_3ldl5YVP8Frpd_ATb_X7iPf711ayBLG5_YXl13MO95O_Es7sn12C1BTpzimQKnl50BrF3Gn9bQWUoH-6oluRcxbKflPsTqoxqgcYngwfKUVEe9iQUQYdOWji_mGxBNsNjsgfC0SbwsHVCQGLj3r7d-z6WOs5k3TBS0uJPGBeCSuOKxssDvOWBK5bIfZYzQJJmnjeesBCFTix7j3HXXAmZM_aPP"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Story Strip -->
+<section class="py-32 bg-surface-container-low text-center overflow-hidden">
+<div class="max-w-4xl mx-auto px-8">
+<span class="text-[10px] tracking-[0.3em] uppercase text-primary mb-6 block font-bold">Heritage &amp; Intent</span>
+<h2 class="text-3xl md:text-4xl leading-relaxed italic text-on-surface">
+                    "Rooted in Scandinavian craftsmanship, designed for the timeless wardrobe."
+                </h2>
+<div class="mt-12 w-12 h-[1px] bg-outline-variant mx-auto"></div>
+</div>
+</section>
+<!-- Featured Products: Clean Minimalism -->
+<section class="py-32 px-8 md:px-20 bg-surface">
+<div class="max-w-[1720px] mx-auto">
+<div class="flex justify-between items-end mb-20">
+<div>
+<h2 class="text-4xl font-semibold tracking-tight text-on-surface">Season's Essentials</h2>
+<p class="text-on-surface-variant mt-2">The foundation of a permanent wardrobe.</p>
+</div>
+<a class="pb-1 border-b border-outline-variant text-sm tracking-widest uppercase text-primary font-semibold hover:border-primary transition-colors" href="#">View All</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] mb-6 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Silk Blazer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Tailored oversized blazer in champagne silk fabric draped elegantly against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiY5cpD6nVBG7eDqHC2tDZr4xHt2hB0lQrMvL38pVRNpPZ9XBOCgJLrzUQNMqa2rdHcINKY1wvohas1inM0FAgD7AufozowB4kGE0qHjS6wfRLnJ1m0k0FyJEA2aVvj8NnliPQUpK72qLzXHjewSQrspeTGZziSiuEe7pjbHVM2nCSqLSHLrsspx-UkQJ_ydOY5qZXLU2dZ51bMEMRjfyz1eFbP2_yAFW0M7n7RuAVaI8T0uaQY3NDGs_XaNNiTrtXWuZGDAYPB8F2"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium text-on-surface">Ivory Silk Blazer</h3>
+<p class="text-sm text-on-surface-variant font-body">Tailored oversized fit</p>
+<p class="text-primary font-medium pt-2">$540</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] mb-6 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Cashmere Scarf" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Soft charcoal cashmere scarf with fringe detail folded neatly on a wooden surface in warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKp9AM--6_hPobF6xA6HeiyLqGtrQ7RUc1F9shjVDhcoIMtyFWVO0ItfBcWIE5OKG_gG27Xj_UP9U80oV3r0yrfxj2MTGwoq28TPWLvrsUm8Iubj9bCet7CeJxdUM7Yu90DPFfpIhTzin3ZmjydOThT5x0KxJjJjQZaeaUXhRWUpJNuEi6UteqYzqgrhmj2NokYz3WaktjShnu3qIvEyz_OPELT-JF6f57DcS-ES08oQHWQKd2b2XS2LeI5Ya41tzJE1axsQFu1FoO"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium text-on-surface">Ribbed Cashmere Scarf</h3>
+<p class="text-sm text-on-surface-variant font-body">100% Mongolian Cashmere</p>
+<p class="text-primary font-medium pt-2">$220</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] mb-6 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Merino Coat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Long merino wool coat in camel color worn by a model in a minimal urban setting at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsiyVeC2ArCHIK1ZjMJQH0XKiqgwMl9x1aPVwsvUFC-dJ3tNau-jZiAWrDMkymhJmlslgB_lGx3sMfwW9X5NiKt9t2-On9tXp8lYseleTiUlqnjYdlktrNlo8LQYtX1n6Asn7G30d-IJu2tRmM5M60PZIXClQ5-qkz9uf3Z5hI7WFvQwHqvf_rHacBU8g1MVsDSZqETyNrqvbZ4fRlpRa_Z4ysEw0BeJn7QpTC7NQ4I6LD7eoK7sz3fenzG8OaAeWZo4xuR_4Urel9"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium text-on-surface">The Meridian Coat</h3>
+<p class="text-sm text-on-surface-variant font-body">Double-faced Merino Wool</p>
+<p class="text-primary font-medium pt-2">$890</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] mb-6 overflow-hidden rounded-xl bg-surface-container">
+<img alt="Knit Trousers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Elegant wide-leg knit trousers in oatmeal beige paired with leather sandals in a bright sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm7CuVmkq-EpJ0fCLWwRVnjVH0hNM0AWhMds71oCV9GWW6Gn6wS8dblIxUvNTRennCxexTr2ousXIx_69kcbzSYDQpJyJIdXgTN2cN2S3WWHSaIipsKiRhY96f23bRvlQ3USN_DLQJGbRcmoJmNL4hUY7rDJcLLZbKTt6bNkkcJRMzhKiFB0qBFbpsF1CL74Yu6AOKldJy6KhJNimJRzplvhD8Yu_qqr2JDDwaqvRdenwKgPI1yunUfiPVhum9tS8gZw7pUZrKzF6C"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-lg font-medium text-on-surface">Sculpted Knit Trousers</h3>
+<p class="text-sm text-on-surface-variant font-body">Structured Cotton-Silk Blend</p>
+<p class="text-primary font-medium pt-2">$310</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Editorial CTA -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-[1720px] mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="h-[600px] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Editorial moodboard" class="w-full h-full object-cover" data-alt="A collection of fashion sketches, fabric swatches, and black and white photographs pinned to a studio moodboard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3m_TlmrQLRH-4zCEEGi-8Tmu0msyYE5v5FRaySTLsvKyouI8jTN-XbIs4NS_WnSXRd2MGUep9tS_WUoypoMbhhpgVUMl4YQvXZlWLI7YllomqoDi3BG7qEnzBZLcs-V_8ryUullRBnlZfpRqN3m72Fu8Mr4ME7lqRvHdDJYMx5ErLbEQ0X8LZxILScMGeX4TN4x9XaVTH8B_iBVMUd29SRhyk6uDXAp620rMVc2ldLfMuJfaFMQiDgG1L-T6bwZVri7wEcWSEMDvE"/>
+</div>
+<div class="space-y-10">
+<span class="text-xs tracking-[0.4em] uppercase text-primary font-bold">The Meridian Journal</span>
+<h2 class="text-5xl font-semibold leading-tight text-on-surface">Conversations on <br/>Quiet Luxury</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-lg">
+                        Subscribe to receive exclusive insights into our seasonal inspirations, craftsmanship techniques, and early access to archival releases.
+                    </p>
+<form class="flex flex-col gap-6 max-w-md">
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-4 px-0 text-on-surface focus:border-primary focus:ring-0 transition-colors placeholder:text-outline/60 outline-none" placeholder="Email Address" type="email"/>
+</div>
+<button class="self-start text-xs tracking-[0.2em] uppercase font-bold text-primary group flex items-center gap-4" type="submit">
+                            Subscribe
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-2" data-icon="east">east</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full mt-24 bg-[#efeeeb] dark:bg-[#151515]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-[1920px] mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-bold text-[#1C1C1C] dark:text-[#fbf9f6]">Atelier Meridian</div>
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-wide normal-case">
+                    Refined essentials for a timeless wardrobe. Crafted with precision in our Northern European studios.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-['Inter'] text-sm tracking-widest uppercase text-[#1C1C1C] dark:text-white font-bold mb-2">Shop</span>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">All Collections</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Archives</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Journal</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-['Inter'] text-sm tracking-widest uppercase text-[#1C1C1C] dark:text-white font-bold mb-2">Service</span>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Shipping</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Sustainability</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Help</a>
+</div>
+<div class="flex flex-col gap-6">
+<span class="font-['Inter'] text-sm tracking-widest uppercase text-[#1C1C1C] dark:text-white font-bold mb-2">Contact</span>
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase">Stockholm, Sweden</p>
+<div class="flex gap-6 text-[#715b3e]">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#1C1C1C]" data-icon="public">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#1C1C1C]" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-[#715b3e]/10 text-center">
+<p class="text-[#715b3e]/50 dark:text-[#8B7355]/50 font-['Inter'] text-[10px] tracking-widest uppercase italic">
+                © 2024 Atelier Meridian. Demonstration only—no real transactions.
+            </p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ATELIER MERIDIAN | Collections</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Noto Serif', serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#d5e4f8",
+                        "tertiary-container": "#6a788a",
+                        "surface-container-highest": "#e4e2df",
+                        "surface-container-high": "#eae8e5",
+                        "secondary-fixed": "#f1e0ce",
+                        "inverse-surface": "#30312f",
+                        "tertiary-fixed-dim": "#b9c8dc",
+                        "surface-tint": "#715b3e",
+                        "inverse-primary": "#dfc29f",
+                        "on-tertiary-fixed": "#0e1d2b",
+                        "primary-fixed": "#fcdeba",
+                        "on-surface-variant": "#4d453c",
+                        "primary-container": "#8b7355",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#574329",
+                        "on-secondary-fixed": "#221a10",
+                        "background": "#fbf9f6",
+                        "primary": "#715b3e",
+                        "outline": "#7f756b",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f6",
+                        "on-tertiary-container": "#ffffff",
+                        "on-surface": "#1b1c1a",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#dfc29f",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#515f71",
+                        "secondary-fixed-dim": "#d4c4b3",
+                        "secondary-container": "#f1e0ce",
+                        "surface-container-low": "#f5f3f0",
+                        "surface-dim": "#dbdad7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1b1c1a",
+                        "inverse-on-surface": "#f2f0ed",
+                        "on-primary-container": "#0a0400",
+                        "on-tertiary-fixed-variant": "#3a4858",
+                        "outline-variant": "#d1c4b9",
+                        "surface-bright": "#fbf9f6",
+                        "surface-variant": "#e4e2df",
+                        "surface-container": "#efeeeb",
+                        "secondary": "#685c4f",
+                        "on-secondary-container": "#6f6255",
+                        "on-secondary-fixed-variant": "#504538",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#281903"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 dark:bg-stone-950/80 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-6 h-16 w-full max-w-screen-2xl mx-auto">
+<button class="text-[#715b3e] dark:text-[#c5b195] hover:opacity-70 transition-opacity duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<div class="text-2xl font-semibold tracking-[0.2em] text-[#1C1C1C] dark:text-stone-100 font-['Noto_Serif'] tracking-tight">ATELIER</div>
+<button class="text-[#715b3e] dark:text-[#c5b195] hover:opacity-70 transition-opacity duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</nav>
+</header>
+<main class="pt-24 pb-12">
+<!-- Hero Header -->
+<section class="px-6 mb-8">
+<span class="text-[10px] uppercase tracking-[0.3em] text-primary/60 block mb-2 font-medium">The 2024 Collection</span>
+<h1 class="text-4xl md:text-5xl font-semibold tracking-tight text-on-surface mb-4">Summer Meridian</h1>
+<p class="text-sm text-on-surface-variant max-w-xs leading-relaxed opacity-80">Refined silhouettes crafted from sustainable organic linens and raw silk textures.</p>
+</section>
+<!-- Category Filter Chips -->
+<nav class="flex overflow-x-auto px-6 gap-3 mb-12 hide-scrollbar">
+<a class="px-6 py-2.5 rounded-full bg-primary text-on-primary text-[11px] uppercase tracking-widest whitespace-nowrap font-medium transition-transform active:scale-95" href="#">All Items</a>
+<a class="px-6 py-2.5 rounded-full bg-surface-container text-on-surface-variant text-[11px] uppercase tracking-widest whitespace-nowrap font-medium transition-colors hover:bg-surface-container-high active:scale-95" href="#">Outerwear</a>
+<a class="px-6 py-2.5 rounded-full bg-surface-container text-on-surface-variant text-[11px] uppercase tracking-widest whitespace-nowrap font-medium transition-colors hover:bg-surface-container-high active:scale-95" href="#">Essentials</a>
+<a class="px-6 py-2.5 rounded-full bg-surface-container text-on-surface-variant text-[11px] uppercase tracking-widest whitespace-nowrap font-medium transition-colors hover:bg-surface-container-high active:scale-95" href="#">Tailoring</a>
+<a class="px-6 py-2.5 rounded-full bg-surface-container text-on-surface-variant text-[11px] uppercase tracking-widest whitespace-nowrap font-medium transition-colors hover:bg-surface-container-high active:scale-95" href="#">Footwear</a>
+</nav>
+<!-- Product Grid: Intentional Asymmetry -->
+<div class="px-6 grid grid-cols-1 md:grid-cols-2 gap-y-16 md:gap-x-12">
+<!-- Product 1: Large Featured Single Column -->
+<article class="group relative flex flex-col gap-6">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-xl">
+<img alt="Linen Drape Coat" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Close-up of a high-end beige linen trench coat with soft natural daylight, focusing on fabric texture and minimalist buttons in a clean studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1npOrHB_SP8_LhvkQqD2iM11L0Np-tMWZ0NxaXAtuRk29PDaSMbXKxvLJhmwhy80bhNQebfsO6V_uWNFhrfSQhIiPIE9mfz7ItFgMXwbT8nnQEBAfLgsTt_gLeomfvOPR7G1-95Dq2AjAaALqXklb4gh7GB_JUIC3rO1kwoBoYgRF7wuH8zEj15sR2zs_9hZii5UF0XVFOfFH-v2XD4mlRmyt98JyIySiu7Ou4I6uhdhxKXFv99-fg3MrFYAPyabTA7rSN_gCeK0y"/>
+</div>
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="text-xl font-medium tracking-tight">Sculptural Linen Overcoat</h3>
+<p class="text-[10px] uppercase tracking-widest text-primary/60 font-semibold">Ecru / 100% Organic</p>
+</div>
+<span class="text-lg font-light">$580</span>
+</div>
+</article>
+<!-- Product 2 & 3: Two-Column Tight Grid -->
+<div class="grid grid-cols-2 gap-6">
+<article class="group relative flex flex-col gap-4">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Silk Camisole" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Editorial fashion photography of a woman wearing a minimalist silk top, soft shadows, warm neutral color palette, elegant pose against a stone wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcEuuuBEnlbouDdPJzkGExa1yJJ1piCiU6GTdMzKneGOvzfDCCrdwOjulms4Ie1QkU9Fns6WqplvQ_U4-eUoOfgOERztWa__tv9H6YQmfm9HsluYh03WJUXh_Lv65oBNxx9q4iO48T1uji341gxYiLYQebsMy7Z1DJrzYncnEABkwP66lhD2cpBV29GvH9eV6MA2f8d2zhxTY-2Jay9bam_zq9mDrofPhIHP4fHBPstKhDnchSRLbgLlTakHD7vZKQ2yNI45e1NCjg"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium tracking-tight leading-tight">Fluid Silk Tank</h3>
+<p class="text-[9px] uppercase tracking-widest text-on-surface-variant/70 font-medium">$220</p>
+</div>
+</article>
+<article class="group relative flex flex-col gap-4">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Pleated Trousers" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Full body shot of model in high-waisted wide leg trousers, minimalist yellow aesthetic, bright diffused lighting, high fashion magazine style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_bJ9GoK2ylkdvXFAaoDgBsPRt7uXk2vDCH-NadcT-0D1AB3pI8zfNk4xV6cKrzsWbvUAn8WE2dhvEL_7ZewzkcAe6WmXLtqiH6mwvF7lXNcY-JzYpL5XEHDaNLheb8znvhElumesNC8B8KLYmGL_1sUNKQg0kM-D0NNwL-xZ9uMGDwnk68koEig4MKoQywiEY5og18wd9MretP-Jim9yHThCNnwzaUGEoqdxuIOWwBUiDwgSOKkeuiCnFfQvoolxaARhZ4_S_3a8C"/>
+</div>
+<div class="space-y-1">
+<h3 class="text-sm font-medium tracking-tight leading-tight">Wide Leg Trouser</h3>
+<p class="text-[9px] uppercase tracking-widest text-on-surface-variant/70 font-medium">$340</p>
+</div>
+</article>
+</div>
+<!-- Product 4: Signature Offset Column -->
+<article class="group relative flex flex-col gap-6 md:pl-16">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container-low rounded-xl">
+<img alt="Merino Knit" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Close up shot of heavy knitwear texture, folded neatly, warm beige yarn, soft sunlight creating gentle shadows on the weave" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbU09abfwcI_Q5lugLT-Fx90Py-lZH1HWp6Kav3e9emysGU5v9mkwRDTPA3UbwEfOTm3phz8rXwZSyf0Ev_2TBVFqROXr_l9s2ApKM_hhtdXAB4ybmIItpUBXRWAuVJU449f9AcTApjkb31RRATz5rD8AKS-ZvIS7HJA4m-E6Pr__NAZxFyTa3AmQFUxw8pOEN67c6VVBgGqSWufmenvRH2zc0Y80QKJOKoV2HdZuWUjrhP_wG1v-xpBAeJTKkg1mdb36Jy1A9UxmR"/>
+</div>
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="text-xl font-medium tracking-tight">Chunky Merino Pullover</h3>
+<p class="text-[10px] uppercase tracking-widest text-primary/60 font-semibold">Oatmeal / Hand-finished</p>
+</div>
+<span class="text-lg font-light">$410</span>
+</div>
+</article>
+<!-- Product 5: Compact Square Grid -->
+<article class="group relative flex flex-col gap-4">
+<div class="aspect-square overflow-hidden bg-surface-container-low rounded-lg">
+<img alt="Leather Tote" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Luxury leather handbag on a marble pedestal, minimalist architectural composition, soft dramatic lighting, expensive materials, clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzpLkpCKWW75GlL_rt1-mYrtIuMDDJ8GOHPe3UKB7c-m_qX6syPAT9T299eB7j-GIGFtXB9BsQbUzcuey-VEqYiLSw4lAFBe782_ROtjRwjV4zaBsHkilTBE1w-LX7tad87MlKjKT48qQGYqvDyCTL2M1z7n6_f8jAnIdIymyrt09HLFmbv3P0Q3oEkISoNm0oBhh_dlWIMYH713bX5vFBPSyAL4gZo07QBiqMEZdN7LYXmy3g1GDU_NHwxCFhqzKLOlB5xIvkT7bk"/>
+</div>
+<div class="flex flex-col gap-1 items-center text-center">
+<h3 class="text-base font-medium tracking-tight">Structured Meridian Tote</h3>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant/70 font-medium">$890</p>
+</div>
+</article>
+</div>
+<!-- Pagination/Load More (Subtle Tonal) -->
+<div class="mt-20 flex flex-col items-center gap-6 px-6">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-medium text-sm tracking-wide transition-all active:scale-[0.98]">
+                View More Pieces
+            </button>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant/50">Showing 6 of 42 Items</p>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#efeeeb] dark:bg-stone-900 flex flex-col items-center gap-8 py-12 px-8 w-full border-t border-[#1C1C1C]/5">
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Collections</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Sustainability</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Atelier Services</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Care Guide</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Privacy</a>
+</div>
+<p class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#715b3e] dark:text-[#c5b195] text-center">
+            © 2024 ATELIER. FOR DEMONSTRATION PURPOSES ONLY.
+        </p>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-[#fbf9f6]/95 backdrop-blur-lg flex items-center justify-around z-50 px-4">
+<a class="flex flex-col items-center text-[#1C1C1C]/60 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center text-[#715b3e] dark:text-[#c5b195]" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center text-[#1C1C1C]/60 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1">Wishlist</span>
+</a>
+<a class="flex flex-col items-center text-[#1C1C1C]/60 dark:text-stone-400" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[9px] uppercase tracking-tighter mt-1">Account</span>
+</a>
+</nav>
+</body></html>

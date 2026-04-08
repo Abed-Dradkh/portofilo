@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2df",
+                    "surface-container-low": "#f5f3f0",
+                    "on-primary-container": "#0a0400",
+                    "on-secondary-fixed": "#221a10",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#dfc29f",
+                    "on-primary-fixed-variant": "#574329",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d1c4b9",
+                    "surface-bright": "#fbf9f6",
+                    "surface": "#fbf9f6",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1b1c1a",
+                    "tertiary-fixed-dim": "#b9c8dc",
+                    "primary": "#715b3e",
+                    "secondary": "#685c4f",
+                    "on-surface-variant": "#4d453c",
+                    "secondary-fixed": "#f1e0ce",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#515f71",
+                    "on-tertiary-fixed-variant": "#3a4858",
+                    "secondary-container": "#f1e0ce",
+                    "surface-tint": "#715b3e",
+                    "surface-container-high": "#eae8e5",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#30312f",
+                    "tertiary-container": "#6a788a",
+                    "tertiary-fixed": "#d5e4f8",
+                    "secondary-fixed-dim": "#d4c4b3",
+                    "inverse-on-surface": "#f2f0ed",
+                    "outline": "#7f756b",
+                    "on-tertiary-fixed": "#0e1d2b",
+                    "surface-dim": "#dbdad7",
+                    "on-primary-fixed": "#281903",
+                    "on-secondary-container": "#6f6255",
+                    "primary-fixed": "#fcdeba",
+                    "on-surface": "#1b1c1a",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#dfc29f",
+                    "surface-container": "#efeeeb",
+                    "primary-container": "#8b7355",
+                    "surface-container-highest": "#e4e2df",
+                    "error": "#ba1a1a",
+                    "background": "#fbf9f6",
+                    "on-secondary-fixed-variant": "#504538"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f6; /* Matching surface background from config */
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 backdrop-blur-xl dark:bg-[#1C1C1C]/80">
+<div class="flex justify-between items-center px-8 py-6 max-w-[1920px] mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-semibold tracking-[-0.02em] text-[#1C1C1C] dark:text-[#fbf9f6] font-['Noto_Serif']">Atelier Meridian</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#1C1C1C] dark:text-[#fbf9f6] border-b border-[#715b3e] pb-1 font-['Noto_Serif'] tracking-tight transition-colors duration-300" href="#">Collections</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] font-['Noto_Serif'] tracking-tight transition-colors duration-300" href="#">Archives</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] font-['Noto_Serif'] tracking-tight transition-colors duration-300" href="#">Editorial</a>
+<a class="text-[#715b3e]/60 dark:text-[#8B7355]/60 hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] font-['Noto_Serif'] tracking-tight transition-colors duration-300" href="#">Atelier</a>
+</div>
+</div>
+<div class="flex items-center gap-6 text-[#715b3e] dark:text-[#8B7355]">
+<button class="hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="hover:text-[#1C1C1C] dark:hover:text-[#fbf9f6] transition-colors duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-24 px-6 md:px-12 lg:px-24 max-w-[1920px] mx-auto">
+<!-- Breadcrumb -->
+<nav class="mb-12">
+<ol class="flex items-center gap-2 text-xs tracking-widest uppercase text-on-surface-variant/60 font-label">
+<li><a class="hover:text-primary transition-colors" href="#">Collections</a></li>
+<li><span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span></li>
+<li><a class="hover:text-primary transition-colors" href="#">Outerwear</a></li>
+<li><span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span></li>
+<li class="text-on-surface-variant">The Signature Merino Coat</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left: Asymmetric Gallery Component -->
+<div class="lg:col-span-7 flex flex-row-reverse gap-6">
+<!-- Main Editorial Image -->
+<div class="flex-1">
+<div class="aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img alt="The Signature Merino Coat" class="w-full h-full object-cover" data-alt="full-length shot of a tall elegant woman wearing a long camel-colored merino wool coat in a minimalist studio setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArZ_xtJIoIq8CkWFLRW1iTNM4_trTfQ8azbtk8A-AX-gGr0xZOOlUdrgnZt1RXhQAZg4Ix5bS07KyFiGxh1cyU5GAesJ65UiBloonpITS7u8_Y9VV0j9pUzNrKLPwvIrYAgt-4FFk35O2TkX6M8SAsvhC3bB3nLXKE_uJF4SNaN3ooNTgyKphoXB7Sb2_9omxOzFk6T-Jf7PL7VrH-KF6ZX2J1VGKtEfd4ZaU3Hg7UMLoAKMDKqDYmWdaqPX_pbe_vfKSPpQ1gargQ"/>
+</div>
+</div>
+<!-- Vertical Thumbnails -->
+<div class="hidden sm:flex flex-col gap-4 w-24">
+<button class="aspect-[3/4] overflow-hidden outline outline-2 outline-primary outline-offset-2">
+<img alt="Thumbnail 1" class="w-full h-full object-cover" data-alt="close-up detail of the collar and fine wool texture of a camel merino coat in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlDB6NLapYyc0pA-EvMo7MCngRaqXVTSHf9rq-5JjThqLo3vFpNnQOgIrCQKc6PZ4Oy4kftut8j4VBP0CRfpPiTJrsGeX_h2nVuctPAd90WbR1qa4SeFSdMqOUQfuAfo_WXL6esE6KJ46oCRHPCyNPcrrr5epZAXn96k1t6dbwpQjvZ6q5KGjZubd_stcy4YwqSLIlWQLDNWS7VKTIBfvcLiAMgGeUck6o7snFX6fyB7kL74cc71L58zaS8_V7jcCtxGP85K1wc_KZ"/>
+</button>
+<button class="aspect-[3/4] overflow-hidden opacity-60 hover:opacity-100 transition-opacity">
+<img alt="Thumbnail 2" class="w-full h-full object-cover" data-alt="back profile view of a high-quality wool coat showcasing its tailored silhouette and fluid movement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFG4y9WwZvKkhrCsb2FrIdYZqBeAI9xgR1sjb6ObJTC5i6LesysCwxTXi70uyhr6FNf_fu54h8KtlarjIdcSxYxMhfxN4QIsyPvaB8tsW4cZDNAIRxZiJab8cckNoPeYhHyyTy9RTMPK4pzSjPxacKDQgDXU8icPUAMmgbmj6SEl4Llk5joQCkdU6OTX_jg0DSfLoVFpKfrXBUJT36HQnDpssXVHxfRJRne3_BDmN2KZArByNVLMk3CxELOm22lKIWr4BoUd6NdqQV"/>
+</button>
+<button class="aspect-[3/4] overflow-hidden opacity-60 hover:opacity-100 transition-opacity">
+<img alt="Thumbnail 3" class="w-full h-full object-cover" data-alt="detail shot of artisan stitching on a luxury wool garment, demonstrating craftsmanship and quality material" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgZgDlzpLdkxRJ-DwN87Czzz9IJSi0BJCrczJFiCoGd1GYC8ZFhjnwMnIJJN_BMHAb8aR0rMO4KrwaBr2bnkM5lRoIhP3brn1BQrXzBNgvDGwdJdRHEvndHTY5ye9g7CKFMzxxrWgtw0UYqGzL4kbNVdQhTy-AagYLY8rCzgOSLVo1vbsYHJ_ow2crgMoK18zEoCcwBFOJYU7ba04Xj7HbjFY-wT4HVafYt2PVyY463w6E9n_0I7f9tTc4-hT35Sc2TYBekEsJHKnw"/>
+</button>
+</div>
+</div>
+<!-- Right: Product Details Container -->
+<div class="lg:col-span-5 lg:sticky lg:top-32">
+<header class="mb-10">
+<span class="text-xs tracking-[0.2em] uppercase text-primary font-label mb-4 block">AW24 Collection</span>
+<h1 class="text-5xl md:text-6xl font-headline font-bold text-on-surface tracking-tight leading-[1.1] mb-6">
+                        The Signature Merino Coat
+                    </h1>
+<p class="text-2xl font-body font-light text-on-surface-variant">$495</p>
+</header>
+<div class="space-y-10">
+<!-- Description -->
+<div class="max-w-md">
+<p class="text-lg text-on-surface-variant leading-relaxed font-light">
+                            A timeless silhouette crafted from 100% fine merino wool. Designed for effortless layering, this piece balances structural elegance with natural warmth.
+                        </p>
+</div>
+<!-- Color Swatches -->
+<div>
+<span class="text-xs tracking-widest uppercase font-label text-on-surface-variant mb-4 block">Color — Camel</span>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-[#C19A6B] outline outline-1 outline-primary outline-offset-4 ring-offset-background"></button>
+<button class="w-10 h-10 rounded-full bg-[#36454F] hover:scale-110 transition-transform duration-200"></button>
+<button class="w-10 h-10 rounded-full bg-[#000080] hover:scale-110 transition-transform duration-200"></button>
+</div>
+</div>
+<!-- Size Selector -->
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="text-xs tracking-widest uppercase font-label text-on-surface-variant">Size</span>
+<button class="text-[10px] tracking-widest uppercase font-label text-primary underline underline-offset-4 decoration-primary/30">Size Guide</button>
+</div>
+<div class="grid grid-cols-4 gap-3">
+<button class="py-4 border border-outline-variant/30 text-sm font-label hover:border-primary hover:text-primary transition-all">S</button>
+<button class="py-4 border border-primary text-sm font-label text-primary bg-surface-container-low">M</button>
+<button class="py-4 border border-outline-variant/30 text-sm font-label hover:border-primary hover:text-primary transition-all">L</button>
+<button class="py-4 border border-outline-variant/30 text-sm font-label hover:border-primary hover:text-primary transition-all">XL</button>
+</div>
+</div>
+<!-- CTA -->
+<div class="pt-4">
+<button class="w-full py-6 bg-primary-container text-on-primary font-label text-sm tracking-[0.15em] uppercase rounded-none hover:bg-primary transition-colors duration-300 shadow-lg shadow-primary/10">
+                            Add to Cart
+                        </button>
+</div>
+<!-- Details Accordion (Simulated) -->
+<div class="space-y-6 pt-10 border-t border-outline-variant/20">
+<details class="group">
+<summary class="list-none flex justify-between items-center cursor-pointer text-xs tracking-widest uppercase font-label text-on-surface group-open:mb-4">
+                                Materials &amp; Care
+                                <span class="material-symbols-outlined text-sm group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="text-sm text-on-surface-variant/80 font-light leading-relaxed space-y-2 pb-4">
+<p>100% Responsibly sourced Merino Wool.</p>
+<p>Dry clean only. Store in a cool, dry place on a wide-shoulder hanger to maintain silhouette.</p>
+</div>
+</details>
+<details class="group">
+<summary class="list-none flex justify-between items-center cursor-pointer text-xs tracking-widest uppercase font-label text-on-surface group-open:mb-4">
+                                Shipping &amp; Returns
+                                <span class="material-symbols-outlined text-sm group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="text-sm text-on-surface-variant/80 font-light leading-relaxed pb-4">
+<p>Complimentary standard shipping on all orders. Returns accepted within 14 days of delivery.</p>
+</div>
+</details>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial "The Making Of" Section (Signature Asymmetry) -->
+<section class="mt-48 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-start-2 md:col-span-5 order-2 md:order-1">
+<h2 class="text-4xl font-headline mb-8 text-on-surface">The Craftsmanship</h2>
+<p class="text-on-surface-variant leading-relaxed text-lg font-light mb-8">
+                    Every meridian coat begins with the selection of the finest wool fibers, meticulously combed and spun to create a yarn that is both exceptionally soft and resilient. Our artisans in Florence then cut and stitch each panel by hand, ensuring that the drape is perfect from every angle.
+                </p>
+<a class="text-xs tracking-[0.2em] uppercase font-label text-primary border-b border-primary/30 pb-2 hover:border-primary transition-all" href="#">Explore the Archive</a>
+</div>
+<div class="md:col-start-8 md:col-span-4 order-1 md:order-2">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Workshop detail" class="w-full h-full object-cover grayscale opacity-90" data-alt="black and white artistic close-up of a tailor's hands working on a wool fabric in a sun-drenched traditional atelier" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx3Rk-2jt-upFwVs2KtbzfWA3b8p6oeaY-kN7Jp0fvl8kFOzqXl3Okh5aXpkfKxXQHkpXV6ORTYrinmkPMpjZSj5BV2YH4EwHekJUxuSfxzI1YLIYZCY4EvOMrYiF94CUPUH2uulD6u53ggHS6WMuAziRAw38-BOqt3CedY3-bDQKKyCqNnN36yIhw0BzxcGbVW8Wq8ASKkI6IR8CqDC7InRL0_7VwGuf4MRIob2h64ADcKplPCDJERoCs5DgS12VQ1LL1JPt2h_PT"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-[#efeeeb] dark:bg-[#151515]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-20 max-w-[1920px] mx-auto">
+<div class="flex flex-col gap-6">
+<span class="text-lg font-bold text-[#1C1C1C] dark:text-[#fbf9f6] font-['Noto_Serif']">Atelier Meridian</span>
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-sm leading-relaxed max-w-xs">
+                    Curating a dialogue between heritage craftsmanship and contemporary minimalism.
+                </p>
+</div>
+<div>
+<h4 class="text-[#1C1C1C] dark:text-white font-['Inter'] text-sm tracking-widest uppercase mb-6">Collections</h4>
+<div class="flex flex-col gap-4">
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Shop</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Sustainability</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Journal</a>
+</div>
+</div>
+<div>
+<h4 class="text-[#1C1C1C] dark:text-white font-['Inter'] text-sm tracking-widest uppercase mb-6">Support</h4>
+<div class="flex flex-col gap-4">
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Help</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">Shipping</a>
+<a class="text-[#715b3e]/70 dark:text-[#8B7355]/70 font-['Inter'] text-sm tracking-widest uppercase hover:underline underline-offset-4 decoration-[#8B7355] transition-opacity opacity-80 hover:opacity-100" href="#">About</a>
+</div>
+</div>
+<div>
+<h4 class="text-[#1C1C1C] dark:text-white font-['Inter'] text-sm tracking-widest uppercase mb-6">Newsletter</h4>
+<p class="text-[#715b3e]/70 dark:text-[#8B7355]/70 text-xs mb-6">Join the atelier for seasonal updates.</p>
+<div class="flex border-b border-[#715b3e]/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-[#715b3e]/40" placeholder="Email Address" type="email"/>
+<button class="material-symbols-outlined text-[#715b3e]" data-icon="arrow_forward">arrow_forward</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 text-center">
+<span class="text-[10px] tracking-widest uppercase font-label text-on-surface-variant/50">© 2024 Atelier Meridian. Demonstration only—no real transactions.</span>
+</div>
+</footer>
+</body></html>

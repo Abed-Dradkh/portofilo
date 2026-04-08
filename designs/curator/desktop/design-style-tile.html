@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#191c1e",
+                    "primary-container": "#0b2a4a",
+                    "on-primary-container": "#7892b7",
+                    "on-tertiary-fixed-variant": "#404754",
+                    "on-tertiary-fixed": "#151c27",
+                    "surface-container-highest": "#e1e2e4",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "on-secondary-container": "#fefcff",
+                    "outline": "#74777f",
+                    "on-surface-variant": "#43474e",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#316bf3",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d9dadc",
+                    "on-primary-fixed-variant": "#2d486a",
+                    "primary-fixed-dim": "#aec8f0",
+                    "surface-tint": "#466083",
+                    "on-background": "#191c1e",
+                    "inverse-primary": "#aec8f0",
+                    "on-secondary-fixed": "#00174b",
+                    "on-error": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "surface-bright": "#f8f9fb",
+                    "tertiary": "#0d1520",
+                    "on-tertiary-container": "#89909f",
+                    "surface-variant": "#e1e2e4",
+                    "surface": "#f8f9fb",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#dce2f3",
+                    "inverse-surface": "#2e3132",
+                    "primary": "#00152d",
+                    "primary-fixed": "#d3e4ff",
+                    "inverse-on-surface": "#f0f1f3",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#222935",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e7e8ea",
+                    "on-primary-fixed": "#001c38",
+                    "on-secondary-fixed-variant": "#003ea8",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8f9fb",
+                    "secondary-fixed": "#dbe1ff",
+                    "outline-variant": "#c4c6cf",
+                    "secondary-fixed-dim": "#b4c5ff",
+                    "secondary": "#0051d5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(11, 42, 74, 0.06);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0051d5 0%, #316bf3 100%);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- Header / TopNavBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-slate-900 dark:text-white">CURATOR</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Manrope'] font-bold tracking-tight text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1" href="#">Inventory</a>
+<a class="font-['Manrope'] font-bold tracking-tight text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">About Demo</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-secondary text-white px-6 py-2 rounded-lg font-['Manrope'] font-bold tracking-tight hover:bg-secondary-container transition-all scale-95 active:opacity-80">Browse Cars</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-8 max-w-screen-2xl mx-auto">
+<header class="mb-24">
+<h1 class="font-headline text-7xl font-extrabold tracking-tighter text-primary mb-4">Precision Curator</h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                A style tile documenting the editorial automotive design system. We prioritize tonal depth, intentional asymmetry, and typographic authority.
+            </p>
+</header>
+<!-- Bento Grid for Style Tile Components -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Colors Section -->
+<section class="col-span-12 lg:col-span-7 bg-surface-container-low rounded-xl p-10">
+<div class="mb-8">
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight">01. Colors</h2>
+<p class="text-on-surface-variant">Defining authority and depth.</p>
+</div>
+<div class="grid grid-cols-5 gap-4">
+<div class="space-y-3">
+<div class="h-32 w-full rounded-xl bg-[#F7F8FA] border border-outline-variant/20"></div>
+<div>
+<p class="font-bold text-sm">Arctic White</p>
+<code class="text-xs text-on-surface-variant">#F7F8FA</code>
+</div>
+</div>
+<div class="space-y-3">
+<div class="h-32 w-full rounded-xl bg-[#FFFFFF] border border-outline-variant/20"></div>
+<div>
+<p class="font-bold text-sm">Paper</p>
+<code class="text-xs text-on-surface-variant">#FFFFFF</code>
+</div>
+</div>
+<div class="space-y-3">
+<div class="h-32 w-full rounded-xl bg-[#0B2A4A]"></div>
+<div>
+<p class="font-bold text-sm">Navy Primary</p>
+<code class="text-xs text-on-surface-variant">#0B2A4A</code>
+</div>
+</div>
+<div class="space-y-3">
+<div class="h-32 w-full rounded-xl bg-[#2563EB]"></div>
+<div>
+<p class="font-bold text-sm">Accent Blue</p>
+<code class="text-xs text-on-surface-variant">#2563EB</code>
+</div>
+</div>
+<div class="space-y-3">
+<div class="h-32 w-full rounded-xl bg-[#111827]"></div>
+<div>
+<p class="font-bold text-sm">Deep Carbon</p>
+<code class="text-xs text-on-surface-variant">#111827</code>
+</div>
+</div>
+</div>
+</section>
+<!-- Typography Section -->
+<section class="col-span-12 lg:col-span-5 bg-surface-container-lowest editorial-shadow rounded-xl p-10">
+<div class="mb-10">
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight">02. Typography</h2>
+<p class="text-on-surface-variant">Editorial voice through Manrope &amp; Inter.</p>
+</div>
+<div class="space-y-8">
+<div>
+<p class="text-xs font-bold text-secondary uppercase tracking-[0.2em] mb-2">Display Large / Manrope</p>
+<h1 class="font-headline text-5xl font-extrabold tracking-tighter text-primary">The Art of Motion.</h1>
+</div>
+<div>
+<p class="text-xs font-bold text-secondary uppercase tracking-[0.2em] mb-2">Headline Small / Manrope</p>
+<h2 class="font-headline text-2xl font-bold text-primary">Curated Performance</h2>
+</div>
+<div>
+<p class="text-xs font-bold text-secondary uppercase tracking-[0.2em] mb-2">Body Medium / Inter</p>
+<p class="text-on-surface leading-relaxed">The interior experience is redefined with sustainably sourced materials and a focus on tactile interaction.</p>
+</div>
+<div>
+<p class="text-xs font-bold text-secondary uppercase tracking-[0.2em] mb-2">Caption / Inter</p>
+<p class="text-on-surface-variant text-sm italic">Standard features include adaptive suspension and premium sound.</p>
+</div>
+</div>
+</section>
+<!-- Buttons Section -->
+<section class="col-span-12 lg:col-span-4 bg-surface-container-low rounded-xl p-10">
+<div class="mb-8">
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight">03. Buttons</h2>
+</div>
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold text-on-surface-variant">Primary Gradient</span>
+<button class="hero-gradient text-white font-bold py-4 px-8 rounded-lg text-center hover:opacity-90 transition-opacity">Schedule Test Drive</button>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold text-on-surface-variant">Secondary Surface</span>
+<button class="bg-surface-container-high text-on-surface font-bold py-4 px-8 rounded-lg text-center hover:bg-surface-dim transition-colors">View Details</button>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold text-on-surface-variant">Tertiary Text</span>
+<button class="text-secondary font-bold py-2 px-0 text-left border-b-2 border-transparent hover:border-secondary transition-all w-fit">Download Brochure</button>
+</div>
+</div>
+</section>
+<!-- Card Anatomy -->
+<section class="col-span-12 lg:col-span-8 bg-surface rounded-xl p-10 border border-surface-container-high">
+<div class="mb-8 flex justify-between items-end">
+<div>
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight">04. Card Anatomy</h2>
+<p class="text-on-surface-variant">Breakdown of the Vehicle Card component.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<!-- The Actual Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow transition-transform hover:scale-[1.02] cursor-pointer">
+<div class="h-64 overflow-hidden">
+<img alt="luxury electric sedan" class="w-full h-full object-cover" data-alt="A high-quality, realistic photograph of a modern luxury sports car in a scenic outdoor setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-OUzNGImRLD7EF8-uVhr5_YAcfSNDW-exCR-ZDYzQ6pmw7m61j_JtBPQFUovzobh5L6aCbzRC4VLVMsVnophj6zja7yac-sgFLX4duaj8WyibLCAyvZzb84ygDXAikJF8tYj4xsX8CD0vcsyilXFm71-ohXr49SQNp3PMpnfIMVLMshz4HEfIfmBGriL7TcuWUdDafMRHxi2mjTsiZ5ibWmQgKnw1tkY4LHQO0jc_ksLgKYcsUYRUOkmDfVne43C22BcBadea6Q"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary">Aura GT-S</h3>
+<p class="text-on-surface-variant text-sm">2024 • Electric</p>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">New Arrival</span>
+</div>
+<div class="flex justify-between items-center mt-6 pt-6 border-t border-outline-variant/10">
+<span class="text-2xl font-bold text-primary">$89,400</span>
+<span class="material-symbols-outlined text-secondary">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Annotations -->
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="h-8 w-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-sm">1</div>
+<div>
+<h4 class="font-bold text-primary">Soft-Crop Imagery</h4>
+<p class="text-sm text-on-surface-variant">XL rounded corners and editorial focal points.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="h-8 w-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-sm">2</div>
+<div>
+<h4 class="font-bold text-primary">Pill Badging</h4>
+<p class="text-sm text-on-surface-variant">Utilizing Secondary Fixed palette for high contrast without visual noise.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="h-8 w-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-sm">3</div>
+<div>
+<h4 class="font-bold text-primary">Tonal Separation</h4>
+<p class="text-sm text-on-surface-variant">Card uses surface-lowest over surface background for depth.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Icons & Chips Section -->
+<section class="col-span-12 lg:col-span-12 bg-surface-container-low rounded-xl p-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight mb-8">05. Chips &amp; Filters</h2>
+<div class="flex flex-wrap gap-3">
+<div class="bg-secondary-fixed text-on-secondary-fixed px-4 py-2 rounded-full text-xs font-bold tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">electric_car</span>
+                                ELECTRIC
+                            </div>
+<div class="bg-surface-container-high text-on-surface px-4 py-2 rounded-full text-xs font-bold tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">speed</span>
+                                PERFORMANCE
+                            </div>
+<div class="bg-surface-container-high text-on-surface px-4 py-2 rounded-full text-xs font-bold tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">shield</span>
+                                PRE-OWNED
+                            </div>
+<div class="bg-surface-container-high text-on-surface px-4 py-2 rounded-full text-xs font-bold tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">eco</span>
+                                HYBRID
+                            </div>
+</div>
+</div>
+<div>
+<h2 class="font-headline text-3xl font-bold text-primary tracking-tight mb-8">06. Trust Icons</h2>
+<div class="grid grid-cols-3 gap-4">
+<div class="flex flex-col items-center text-center p-4 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-3xl text-secondary mb-3" data-weight="fill">verified</span>
+<span class="text-xs font-bold text-primary">Certified</span>
+</div>
+<div class="flex flex-col items-center text-center p-4 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-3xl text-secondary mb-3">history</span>
+<span class="text-xs font-bold text-primary">History Report</span>
+</div>
+<div class="flex flex-col items-center text-center p-4 bg-surface-container-lowest rounded-xl">
+<span class="material-symbols-outlined text-3xl text-secondary mb-3">workspace_premium</span>
+<span class="text-xs font-bold text-primary">Warranty</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer from JSON -->
+<footer class="w-full mt-auto bg-slate-100 dark:bg-slate-900">
+<div class="flex flex-col items-center py-12 px-8 space-y-4">
+<div class="flex space-x-6">
+<a class="font-['Inter'] text-sm tracking-wide text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Inter'] text-sm tracking-wide text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Terms of Service</a>
+<a class="font-['Inter'] text-sm tracking-wide text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Contact</a>
+</div>
+<p class="font-['Inter'] text-sm tracking-wide text-slate-500 dark:text-slate-400 opacity-100 hover:opacity-80 transition-opacity">
+                © 2024 Precision Curator Automotive Group. Demo Disclaimer: For portfolio representation only.
+            </p>
+</div>
+</footer>
+</body></html>

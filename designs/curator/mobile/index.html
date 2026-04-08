@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b4c5ff",
+                    "on-secondary-fixed-variant": "#003ea8",
+                    "surface-container-low": "#f2f4f6",
+                    "on-tertiary-fixed": "#151c27",
+                    "secondary-fixed": "#dbe1ff",
+                    "tertiary-fixed": "#dce2f3",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "secondary-container": "#316bf3",
+                    "on-background": "#191c1e",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "tertiary": "#0d1520",
+                    "inverse-primary": "#aec8f0",
+                    "on-primary": "#ffffff",
+                    "surface": "#f8f9fb",
+                    "on-tertiary-container": "#89909f",
+                    "tertiary-container": "#222935",
+                    "primary-fixed-dim": "#aec8f0",
+                    "outline-variant": "#c4c6cf",
+                    "inverse-on-surface": "#f0f1f3",
+                    "surface-container": "#edeef0",
+                    "on-tertiary-fixed-variant": "#404754",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#466083",
+                    "secondary": "#0051d5",
+                    "surface-variant": "#e1e2e4",
+                    "primary-container": "#0b2a4a",
+                    "on-primary-fixed": "#001c38",
+                    "on-secondary-fixed": "#00174b",
+                    "primary": "#00152d",
+                    "surface-bright": "#f8f9fb",
+                    "on-secondary-container": "#fefcff",
+                    "outline": "#74777f",
+                    "on-primary-container": "#7892b7",
+                    "on-primary-fixed-variant": "#2d486a",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e1e2e4",
+                    "inverse-surface": "#2e3132",
+                    "primary-fixed": "#d3e4ff",
+                    "on-surface-variant": "#43474e",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e7e8ea",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d9dadc",
+                    "background": "#f8f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-900 dark:text-slate-50 active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="text-xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50 font-headline">PRECISION</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-900 dark:text-slate-50 active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative h-[751px] flex flex-col justify-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury sports car" class="w-full h-full object-cover" data-alt="Close-up side profile of a dark sleek metallic sports car parked on an urban street at dusk with soft city lights reflecting on the body" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGY0xo8dNqA1Z0xjCCDekj4faeFh3NQYrhvBllWjJ2pmZdmLCpw5qjvDfJQoUASkkY2l1R-6AQnBdbFIPdldmOtAS0hhDKBMUhlcMn1V_msWHfAb3yPMAQkY5kmBbazRTVtCEsRcIQWF0Jhz9yPO3JrdV9CgXrv2yXX6_nNmr4wqWw66HzcW2Uo0ne3EL7MOwRhzrRPR8MKVK4afyYZWtuyLXe1HAjUvHSaBj5DGoUeEFFYnLKQ6jjD1OgZ0A3QVGOdJWmZDNuJA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-primary-container/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-6 pb-12 space-y-6">
+<h1 class="text-5xl font-extrabold text-white font-headline leading-[1.1] tracking-tight">
+                    Find Your <br/> Next Drive
+                </h1>
+<div class="w-full">
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-on-primary-container">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-container-lowest/10 backdrop-blur-md border border-white/20 rounded-full text-white placeholder:text-white/60 focus:ring-2 focus:ring-secondary focus:bg-white focus:text-primary transition-all outline-none" placeholder="Search model, year, or style..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Strip -->
+<section class="bg-surface-container-low py-12 px-6">
+<div class="flex flex-col space-y-8 items-center text-center">
+<div class="flex flex-col items-center space-y-3">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+</div>
+<span class="font-headline font-bold text-primary tracking-tight">Demo Inventory</span>
+</div>
+<div class="flex flex-col items-center space-y-3">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined" data-icon="verified_user">verified_user</span>
+</div>
+<span class="font-headline font-bold text-primary tracking-tight">Secure Checkout UI</span>
+</div>
+<div class="flex flex-col items-center space-y-3">
+<div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined" data-icon="devices">devices</span>
+</div>
+<span class="font-headline font-bold text-primary tracking-tight">Responsive Design</span>
+</div>
+</div>
+</section>
+<!-- Curated Selection -->
+<section class="px-6 py-16 bg-background">
+<div class="flex justify-between items-end mb-8">
+<div>
+<span class="text-xs font-bold tracking-[0.2em] text-secondary uppercase font-label">Handpicked</span>
+<h2 class="text-3xl font-extrabold text-primary font-headline mt-1">Curated Selection</h2>
+</div>
+</div>
+<div class="flex flex-col gap-8">
+<!-- Vehicle Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm active:scale-[0.98] transition-all">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img alt="Luxury SUV" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sleek white modern electric SUV driving on a mountain road during the day with bright clean natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEBIk_6ASsGZn-618xHlMSQsBx4qWgREwfeMV4k15F1TYve8Q83IpYv0ipbb8CJNNX4WLecnfR5jgnj0rv81c_p4sD5I6wPy3-YioRH6cIgITWr4SdbJLTJNXIxjeMsgTcY7AkcAUef3rwwWNVZgH380A6hG25x5QFDWkGSD7gvK6GZ1AAAaXI9_AdA8UiBU8uVUx17uYryDK36_i--3aWar3XC8FeWTeJ_GRlieBUs_HBr2O50_z8kDmqVnZ3KwVe3xZ66MGsjA"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase font-label">New Arrival</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-primary font-headline">Velare S-Class</h3>
+<span class="text-sm font-medium text-on-surface-variant font-body">2024</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-surface-container">
+<span class="text-2xl font-extrabold text-primary font-headline">$89,400</span>
+<button class="bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-secondary/20">Details</button>
+</div>
+</div>
+</div>
+<!-- Vehicle Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm active:scale-[0.98] transition-all">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img alt="Executive Sedan" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant metallic grey executive sedan parked in a high-end minimalist concrete driveway with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtMuFR8QmxEZe-KXydwFJNSZzST-bDq3F6y17XazB3HmwF6_PfSdXLMd61vm-ZqKOfmCdRLu4bAd6djVUS5Z3Mv5fdHSW7D5aCi1-XbGiOR49sfEZXUhCeJmks7WG_HL6xUsYCKVCwo3Fw_r3JdjZLFXzP_0mXh83uXb-jVPAuo_DRZ0fYyisgpr-06KmjUMdAOxcUa-3P6bTrwgDDXBBlEpXBMHenAGkzljhy-2bCnaxmQudgQx9Re1NA9YQtrTp5aXszp1P8Dg"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase font-label">Bespoke</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-primary font-headline">Apex Executive</h3>
+<span class="text-sm font-medium text-on-surface-variant font-body">2023</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-surface-container">
+<span class="text-2xl font-extrabold text-primary font-headline">$112,000</span>
+<button class="bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-secondary/20">Details</button>
+</div>
+</div>
+</div>
+<!-- Vehicle Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm active:scale-[0.98] transition-all">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img alt="Convertible Sport" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Vibrant red convertible sports car driving through a coastal road at sunset with golden warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8LcoHJ32s4NQKvI_56kqgZtdxIbDjVUHro0AGUlJ-cYzhOIoQkV_l98I_LaSNBypNSdk7MihZ75MwBviXGmoxo0C2oeMeslnsJWNPI_0iTB9LP-dDrCT8NiAQEp_VYAWzo9fN8r4xJC5D5yMGFX_TsYj5tb-jpKumCpNaiolzPHqeh6xLevxKghrl83cFBRC0PPAutAZGLe4h-Rzv0EbZrh-Fo87OQgIiLlOMcnmh7lWU7LMCNseKay7BJQ90iypeoGv4Ohd8VA"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-primary font-headline">Zenith Roadster</h3>
+<span class="text-sm font-medium text-on-surface-variant font-body">2024</span>
+</div>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-surface-container">
+<span class="text-2xl font-extrabold text-primary font-headline">$74,200</span>
+<button class="bg-secondary-container text-on-secondary px-5 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-secondary/20">Details</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Email Signup Section -->
+<section class="mx-6 my-16 p-8 bg-primary-container rounded-3xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/20 blur-3xl rounded-full translate-x-1/2 -translate-y-1/2"></div>
+<div class="relative z-10 text-center space-y-6">
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/10 text-secondary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h2 class="text-3xl font-extrabold text-white font-headline leading-tight">Join The Inner Circle</h2>
+<p class="text-on-primary-container font-body">Get exclusive access to private inventory and early bespoke announcements.</p>
+<div class="flex flex-col space-y-3">
+<input class="w-full h-14 px-6 bg-white/5 border border-white/10 rounded-xl text-white outline-none focus:border-secondary transition-colors text-center" placeholder="Email Address" type="email"/>
+<button class="w-full h-14 bg-gradient-to-r from-secondary to-secondary-container text-white font-bold rounded-xl active:scale-[0.98] transition-all">Subscribe Now</button>
+</div>
+<p class="text-[10px] text-on-primary-container/60 font-body uppercase tracking-widest">Membership is complimentary</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex flex-col items-center text-center p-12 space-y-4 w-full">
+<div class="flex gap-6 mb-4">
+<a class="text-slate-500 dark:text-slate-400 font-inter text-xs hover:text-blue-700 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 font-inter text-xs hover:text-blue-700 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 font-inter text-xs hover:text-blue-700 transition-colors" href="#">Cookie Settings</a>
+</div>
+<p class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 max-w-xs">
+            © 2024 Precision Curator Automotive. For demonstration purposes only.
+        </p>
+</footer>
+<!-- Bottom Navigation (Mobile Only Shell Requirement) -->
+<div class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] bg-primary-container/90 backdrop-blur-xl h-16 rounded-full flex items-center justify-around px-4 shadow-2xl z-50">
+<button class="flex flex-col items-center gap-1 text-blue-700 dark:text-blue-400 font-bold">
+<span class="material-symbols-outlined" data-icon="directions_car" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="text-[10px] uppercase tracking-tighter font-headline">Inventory</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-[10px] uppercase tracking-tighter font-headline">Bespoke</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="text-[10px] uppercase tracking-tighter font-headline">Finance</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-[10px] uppercase tracking-tighter font-headline">Contact</span>
+</button>
+</div>
+</body></html>

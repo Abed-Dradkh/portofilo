@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Noto+Serif:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#d5e4f8",
+                        "tertiary-container": "#6a788a",
+                        "surface-container-highest": "#e4e2df",
+                        "surface-container-high": "#eae8e5",
+                        "secondary-fixed": "#f1e0ce",
+                        "inverse-surface": "#30312f",
+                        "tertiary-fixed-dim": "#b9c8dc",
+                        "surface-tint": "#715b3e",
+                        "inverse-primary": "#dfc29f",
+                        "on-tertiary-fixed": "#0e1d2b",
+                        "primary-fixed": "#fcdeba",
+                        "on-surface-variant": "#4d453c",
+                        "primary-container": "#8b7355",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#574329",
+                        "on-secondary-fixed": "#221a10",
+                        "background": "#fbf9f6",
+                        "primary": "#715b3e",
+                        "outline": "#7f756b",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f6",
+                        "on-tertiary-container": "#ffffff",
+                        "on-surface": "#1b1c1a",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#dfc29f",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#515f71",
+                        "secondary-fixed-dim": "#d4c4b3",
+                        "secondary-container": "#f1e0ce",
+                        "surface-container-low": "#f5f3f0",
+                        "surface-dim": "#dbdad7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1b1c1a",
+                        "inverse-on-surface": "#f2f0ed",
+                        "on-primary-container": "#0a0400",
+                        "on-tertiary-fixed-variant": "#3a4858",
+                        "outline-variant": "#d1c4b9",
+                        "surface-bright": "#fbf9f6",
+                        "surface-variant": "#e4e2df",
+                        "surface-container": "#efeeeb",
+                        "secondary": "#685c4f",
+                        "on-secondary-container": "#6f6255",
+                        "on-secondary-fixed-variant": "#504538",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#281903"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 dark:bg-stone-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-screen-2xl mx-auto">
+<button class="text-[#715b3e] dark:text-[#c5b195] hover:opacity-70 transition-opacity duration-300 Active: scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<h1 class="font-['Noto_Serif'] text-2xl font-semibold tracking-[0.2em] text-[#1C1C1C] dark:text-stone-100">ATELIER</h1>
+<button class="text-[#1C1C1C]/60 dark:text-stone-400 hover:opacity-70 transition-opacity duration-300 Active: scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</nav>
+<main class="pt-16 pb-24">
+<!-- Hero Section: The Art of Essentialism -->
+<section class="relative h-[751px] w-full overflow-hidden flex flex-col justify-end p-8">
+<div class="absolute inset-0 z-0">
+<img alt="Editorial fashion" class="w-full h-full object-cover" data-alt="Minimalist editorial portrait of a person in high-end linen clothing standing in a sunlit architectural space with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCieBKVUGQzgQFlJVWmaXZFFZJLgU8RotwQKKrK8kaETELS5sWdVL1jc_5vRg8mBBcTy4s8DP0e8SyiMZFQWyx9BVCqBd4enisGFoH1v3WmEJDN8kOMh5HnKL_ng2MMVsfPbnA7Fdl2OSZWvf6OFSyWy-sMgGS_0mjPpirgpmEeTP4uHpASsKXsVetAyPI244HBeHaqsGmEEbTpKsFJNKULOL957hrei7t6pWR5dExhfhIm6CeTkpeYtwgizPF-58CLiHzvxDHVHOq4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1C1C1C]/40 to-transparent"></div>
+</div>
+<div class="relative z-10 space-y-6 max-w-sm">
+<div class="space-y-2">
+<h2 class="font-headline text-4xl text-white leading-tight tracking-tight">The Art of Essentialism</h2>
+<p class="font-body text-sm text-white/90 leading-relaxed max-w-[280px]">Curating a wardrobe that speaks of permanence, craft, and quiet luxury.</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-label text-sm tracking-widest uppercase transition-transform active:scale-95 shadow-lg shadow-primary/20">
+                    Shop Collection
+                </button>
+</div>
+</section>
+<!-- Brand Story Strip -->
+<section class="py-16 px-8 bg-surface-container-low">
+<div class="flex flex-col items-center text-center space-y-4 max-w-xs mx-auto">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-primary">Est. 2024</span>
+<p class="font-headline text-xl leading-relaxed text-on-surface italic">
+                    "Craftsmanship is the visible language of care."
+                </p>
+<div class="w-12 h-[1px] bg-outline-variant/30"></div>
+<p class="font-body text-xs text-on-surface-variant leading-loose">
+                    Atelier Meridian is a study in tonal harmony and organic materials. Every piece is an intentional response to the fast-paced world.
+                </p>
+</div>
+</section>
+<!-- Featured Products: Horizontal Scroll -->
+<section class="py-20 overflow-hidden">
+<div class="px-8 mb-8 flex justify-between items-end">
+<div class="space-y-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">New Arrivals</span>
+<h3 class="font-headline text-2xl">The Core Series</h3>
+</div>
+<a class="font-label text-[10px] uppercase tracking-widest text-primary border-b border-primary/20 pb-1" href="#">View All</a>
+</div>
+<div class="flex gap-6 overflow-x-auto px-8 hide-scrollbar snap-x snap-mandatory">
+<!-- Product 1 -->
+<div class="flex-none w-[70%] snap-start group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden mb-4">
+<img alt="Ivory Silk Shirt" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of a high-quality ivory silk shirt draped on a minimalist wooden hanger against a beige wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5wFmeMEEknXoaSIsjf1RfxNP1XZA7F-TD2vibMhNNwTGyYquJGXaZNVqHPTJ2bugPBAcREthI8Wq0PEzDXTEshmTWJ5doY2FlFMurCbGPgnzasX2rg1bqIAaGHdazOGNXwugM7QwZRTA_OqtZyLtFG1f7d-Z9nij90v2KO5G9AyrYOqsD92t-ERlrf3wDwdOYpFlJ0aiA-SXzP74KslCbvXm8NONDgPJ4Gbp1OsRga6FFBE7ybkQbRQeqmiK4wC2NGHaRxJQQxBBa"/>
+</div>
+<div class="space-y-1">
+<h4 class="font-body text-sm text-on-surface font-medium">Ivory Silk Shirt</h4>
+<p class="font-label text-xs text-on-surface-variant">$240.00</p>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="flex-none w-[70%] snap-start group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden mb-4">
+<img alt="Merino Wool Coat" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Long tan merino wool coat styled with neutral tones in an outdoor setting with architectural concrete pillars" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWG3SuyhcpOe46ryWZMc38Jb5qzmBXwzO_a8-GmD67Lt-tM81GWzjmqBm25EqONxGP4etPboaGaJnsU_Gxl5Kic8HogsPVLPhMJllDeW6lzqejTwZAayyyWXU6fbgY1ruF0g9KUfnACrHuKmiEv1IdRiFNNZsWEHwSZ2mboE4CylZVfUzINh0xbkB_c2pXsxa2jUSdWioG3OayjYS_4xUoJxvtEc43I-_F_4CoS6ePHcv-tRQAWxYfwj9vZWEBVMr3c4SUDFdt4q1G"/>
+</div>
+<div class="space-y-1">
+<h4 class="font-body text-sm text-on-surface font-medium">Merino Wool Coat</h4>
+<p class="font-label text-xs text-on-surface-variant">$890.00</p>
+</div>
+</div>
+<!-- Product 3 (Hidden partially) -->
+<div class="flex-none w-[70%] snap-start group">
+<div class="aspect-[3/4] bg-surface-container overflow-hidden mb-4">
+<img alt="Tapered Trouser" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Details of sand-colored tapered cotton trousers featuring clean pleats and high-quality stitching" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC403iVQEUx-0ZLvHpCWZc5Q6Oay4WBFA4dPnhdIhDRNQaC1xFL__YIp7dijptsBBiLZqUKDj-yICHyEbC_l4cPdaExkS-4ohjBKXs8ODiqJ5zfN4ModMZecGRy1o87UiLZcl3FqSh7uXHg3xRYW7Q099cD0eDCCs8EQ6P6avmje3qy4OfXB9Bar0wUkVAaHrgng_sgyLyuVk0fowMaVP3bDYMxZr7rLd2BEXw7R2cZKRmIa72ZRdc28RK0BVTRoGPXvDYU6U3Awl3G"/>
+</div>
+<div class="space-y-1">
+<h4 class="font-body text-sm text-on-surface font-medium">Tapered Trouser</h4>
+<p class="font-label text-xs text-on-surface-variant">$310.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Editorial Module -->
+<section class="px-8 pb-20">
+<div class="bg-primary-container p-1 rounded-2xl">
+<div class="relative bg-surface rounded-xl overflow-hidden p-8 flex flex-col gap-8">
+<div class="w-full aspect-square overflow-hidden rounded-lg">
+<img alt="Asymmetric Editorial" class="w-full h-full object-cover" data-alt="Editorial fashion photography of a woman sitting in an abstract pose, wearing oversized sculptural beige knitwear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOtV-B9lNeRWMOwdsQPAVj7o1KbxVE9EPMtwuftK-_r4aPnS03RF0Frf7_P_SAdOg9qSDejU7Tc_sSdRHWgbPrPxqmjP1wPDvXgRZdIh1cojPRC4phbn-i-ybZw_D9N8qOlXAz2tba5yYbSHhgp5WQ_MGjCv_B702f4MjpxptsJ8nlCwD3XOOJxaA7XqHds0nhREgQGB4_Vh3sh_QXl5qZRgi8RP5yGt6C9Ix4ON5-3g681T4fLZ37oP2BhFnVuLxxfxqlGErvcpuU"/>
+</div>
+<div class="space-y-4">
+<h3 class="font-headline text-3xl leading-tight">The Sculptural <br/>Knitwear</h3>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                            A limited exploration of form and fiber, handmade in our local workshop.
+                        </p>
+<a class="inline-block font-label text-xs uppercase tracking-widest text-primary font-semibold" href="#">Explore Origin →</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#efeeeb] dark:bg-stone-900 flex flex-col items-center gap-8 py-12 px-8 w-full border-t border-[#1C1C1C]/5">
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Collections</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Sustainability</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Services</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Care Guide</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest text-[#1C1C1C]/50 dark:text-stone-500 hover:text-[#1C1C1C] dark:hover:text-white transition-colors" href="#">Privacy</a>
+</div>
+<div class="text-[#715b3e] dark:text-[#c5b195] font-['Inter'] text-[10px] uppercase tracking-widest text-center">
+            © 2024 ATELIER. FOR DEMONSTRATION PURPOSES ONLY.
+        </div>
+</footer>
+<!-- Bottom Navigation (Mobile Primary) -->
+<nav class="fixed bottom-0 left-0 right-0 bg-[#fbf9f6]/90 backdrop-blur-xl border-t border-black/5 md:hidden z-50">
+<div class="flex justify-around items-center h-20 px-4">
+<a class="flex flex-col items-center gap-1 text-[#715b3e]" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] uppercase tracking-tighter font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#1C1C1C]/40" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="text-[10px] uppercase tracking-tighter font-medium">Explore</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#1C1C1C]/40" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="text-[10px] uppercase tracking-tighter font-medium">Wishlist</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#1C1C1C]/40" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] uppercase tracking-tighter font-medium">Account</span>
+</a>
+</div>
+</nav>
+</body></html>

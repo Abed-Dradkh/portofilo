@@ -1,0 +1,114 @@
+[
+  {
+    "id": "am-001",
+    "slug": "signature-merino-coat",
+    "title": "Signature Merino Coat",
+    "price": 598,
+    "currency": "USD",
+    "category": "Outerwear",
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=900&q=80"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Camel", "swatch": "#C4A574" },
+      { "name": "Graphite", "swatch": "#4A4A4A" }
+    ],
+    "description": "Double-faced merino wool with a relaxed silhouette. Designed for transitional seasons and city evenings.",
+    "materials": "100% merino wool. Dry clean only."
+  },
+  {
+    "id": "am-002",
+    "slug": "fine-rib-cashmere-crew",
+    "title": "Fine Rib Cashmere Crew",
+    "price": 248,
+    "currency": "USD",
+    "category": "Knitwear",
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=900&q=80"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      { "name": "Ivory", "swatch": "#F5F0E8" },
+      { "name": "Moss", "swatch": "#5C6B5A" }
+    ],
+    "description": "Featherlight rib stitch in responsibly sourced cashmere. A quiet everyday layer.",
+    "materials": "100% cashmere. Hand wash cold."
+  },
+  {
+    "id": "am-003",
+    "slug": "tailored-wool-trousers",
+    "title": "Tailored Wool Trousers",
+    "price": 320,
+    "currency": "USD",
+    "category": "Bottoms",
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900&q=80"
+    ],
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": [
+      { "name": "Charcoal", "swatch": "#3D3D3D" },
+      { "name": "Warm Grey", "swatch": "#8B8680" }
+    ],
+    "description": "High-rise, pressed crease, Italian wool blend. Cut for movement without losing structure.",
+    "materials": "70% wool, 28% polyester, 2% elastane. Dry clean."
+  },
+  {
+    "id": "am-004",
+    "slug": "silk-band-collar-shirt",
+    "title": "Silk Band-Collar Shirt",
+    "price": 198,
+    "currency": "USD",
+    "category": "Tops",
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=900&q=80"
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": [
+      { "name": "Pearl", "swatch": "#E8E4E0" },
+      { "name": "Ink", "swatch": "#1C1C1C" }
+    ],
+    "description": "Matte silk with a minimal band collar. Evening-ready without feeling formal.",
+    "materials": "100% silk. Dry clean."
+  },
+  {
+    "id": "am-005",
+    "slug": "brushed-alpaca-scarf",
+    "title": "Brushed Alpaca Scarf",
+    "price": 128,
+    "currency": "USD",
+    "category": "Accessories",
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": ["One size"],
+    "colors": [
+      { "name": "Oat", "swatch": "#D4C4B0" },
+      { "name": "Slate", "swatch": "#6B6B6B" }
+    ],
+    "description": "Extra-long wrap in brushed baby alpaca. Soft structure, no itch.",
+    "materials": "100% baby alpaca."
+  },
+  {
+    "id": "am-006",
+    "slug": "vegetable-tanned-belt",
+    "title": "Vegetable-Tanned Belt",
+    "price": 95,
+    "currency": "USD",
+    "category": "Accessories",
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": ["S", "M", "L"],
+    "colors": [{ "name": "Cognac", "swatch": "#8B7355" }],
+    "description": "Narrow profile belt in Italian vegetable-tanned leather. Brass buckle.",
+    "materials": "Leather, brass."
+  }
+]

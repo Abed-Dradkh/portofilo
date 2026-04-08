@@ -97,12 +97,24 @@
         aria-label="Mobile sections"
       >
         <div class="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-8">
-          <a class="nav-link py-3 text-base" href="#home" data-section-nav>Home</a>
-          <a class="nav-link py-3 text-base" href="#about" data-section-nav>About</a>
-          <a class="nav-link py-3 text-base" href="#projects" data-section-nav>Projects</a>
-          <a class="nav-link py-3 text-base" href="#experience" data-section-nav>Experience</a>
-          <a class="nav-link py-3 text-base" href="#expertise" data-section-nav>Expertise</a>
-          <a class="nav-link py-3 text-base" href="#contact" data-section-nav>Contact</a>
+          <a class="nav-link py-3 text-base" href="#home" data-section-nav
+            >Home</a
+          >
+          <a class="nav-link py-3 text-base" href="#about" data-section-nav
+            >About</a
+          >
+          <a class="nav-link py-3 text-base" href="#projects" data-section-nav
+            >Projects</a
+          >
+          <a class="nav-link py-3 text-base" href="#experience" data-section-nav
+            >Experience</a
+          >
+          <a class="nav-link py-3 text-base" href="#expertise" data-section-nav
+            >Expertise</a
+          >
+          <a class="nav-link py-3 text-base" href="#contact" data-section-nav
+            >Contact</a
+          >
         </div>
       </div>
     </header>
@@ -255,11 +267,12 @@
             </h2>
           </div>
           <div class="grid grid-cols-1 gap-8 md:grid-cols-12">
+            <div class="flex flex-col gap-8 md:col-span-8">
             <a
               href="https://github.com/Abed-Dradkh/Movie-App"
               target="_blank"
               rel="noopener noreferrer"
-              class="group block cursor-pointer no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface md:col-span-8"
+              class="group block cursor-pointer no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
               aria-label="Movie App — open repository on GitHub"
             >
               <div
@@ -309,7 +322,9 @@
                 </div>
               </div>
             </a>
-            <div class="flex flex-col gap-8 md:col-span-4">
+            <div
+              class="grid grid-cols-1 gap-8 sm:grid-cols-2"
+            >
               <a
                 href="https://github.com/Abed-Dradkh/ecommerceApp"
                 target="_blank"
@@ -346,6 +361,43 @@
                   >
                 </div>
               </a>
+              <a
+                href="/demo/atelier-meridian/"
+                class="group block no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                aria-label="Atelier Meridian — open fashion storefront"
+              >
+                <div
+                  class="group relative h-[220px] overflow-hidden rounded-3xl border border-outline-variant/20 bg-surface-container-low p-8 shadow-sm transition-all hover:border-tertiary/30 dark:border-outline-variant/10 dark:shadow-none sm:h-[234px]"
+                >
+                  <div class="relative z-10">
+                    <h4 class="mb-2 text-2xl font-bold text-on-surface">
+                      Atelier Meridian
+                    </h4>
+                    <p class="text-sm text-on-surface-variant">
+                      Quiet-luxury fashion storefront: collection, product
+                      detail, cart, and checkout flow (static HTML + JSON).
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-2">
+                      <span
+                        class="rounded border border-tertiary/20 px-2 py-0.5 text-[10px] text-tertiary/60"
+                        >HTML</span
+                      >
+                      <span
+                        class="rounded border border-tertiary/20 px-2 py-0.5 text-[10px] text-tertiary/60"
+                        >Tailwind</span
+                      >
+                    </div>
+                  </div>
+                  <span
+                    class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-surface opacity-[0.07] transition-opacity group-hover:opacity-[0.12] dark:opacity-[0.03] dark:group-hover:opacity-[0.07]"
+                    aria-hidden="true"
+                    >checkroom</span
+                  >
+                </div>
+              </a>
+            </div>
+            </div>
+            <div class="flex flex-col gap-8 md:col-span-4">
               <a
                 href="/demo/automotive/"
                 class="group block no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
@@ -407,6 +459,42 @@
                   >database</span
                 >
               </div>
+              <a
+                href="https://github.com/Abed-Dradkh"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group block no-underline text-inherit outline-none focus-visible:ring-2 focus-visible:ring-tertiary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+                aria-label="GitHub profile — more repositories and open-source work"
+              >
+                <div
+                  class="group relative h-[220px] overflow-hidden rounded-3xl border border-outline-variant/15 bg-surface-container-high p-8 shadow-sm transition-colors hover:bg-surface-bright dark:border-transparent dark:shadow-none sm:h-[234px]"
+                >
+                  <div class="relative z-10">
+                    <h4 class="mb-2 text-2xl font-bold text-on-surface">
+                      Open source
+                    </h4>
+                    <p class="text-sm text-on-surface-variant">
+                      More repositories, experiments, and contributions on
+                      GitHub.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-2">
+                      <span
+                        class="rounded border border-primary/20 px-2 py-0.5 text-[10px] text-primary/60"
+                        >GitHub</span
+                      >
+                      <span
+                        class="rounded border border-primary/20 px-2 py-0.5 text-[10px] text-primary/60"
+                        >OSS</span
+                      >
+                    </div>
+                  </div>
+                  <span
+                    class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-surface opacity-[0.07] transition-opacity group-hover:opacity-[0.12] dark:opacity-[0.03] dark:group-hover:opacity-[0.07]"
+                    aria-hidden="true"
+                    >code</span
+                  >
+                </div>
+              </a>
             </div>
           </div>
         </div>
@@ -467,8 +555,8 @@
                     Multiple agencies
                   </div>
                   <p class="leading-relaxed text-on-surface-variant">
-                    Delivered cross-platform projects with Flutter and React
-                    for multiple agencies, taught students, and mentored junior
+                    Delivered cross-platform projects with Flutter and React for
+                    multiple agencies, taught students, and mentored junior
                     developers in TDD practices.
                   </p>
                 </div>

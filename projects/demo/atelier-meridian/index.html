@@ -1,0 +1,398 @@
+<!doctype html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Meridian | The Art of Essentialism</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "atelier-canvas": "#FBF9F6",
+              "atelier-surface": "#FFFFFF",
+              "atelier-elevated": "#EFEEEB",
+              "atelier-section": "#F5F3F0",
+              "atelier-text": "#1C1C1C",
+              "atelier-muted": "#6B6B6B",
+              "atelier-soft": "#4D453C",
+              "atelier-accent": "#8B7355",
+              "atelier-accent-deep": "#715B3E",
+              "atelier-border": "#E8E4DE",
+              "atelier-card": "#EFEEEB",
+            },
+            fontFamily: {
+              serif: ['"Noto Serif"', "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+            borderRadius: {
+              atelier: "0.75rem",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+        font-size: 1.5rem;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-atelier-canvas font-sans text-atelier-text selection:bg-atelier-accent selection:text-white antialiased"
+  >
+    <a
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-atelier-surface focus:px-4 focus:py-2 focus:text-atelier-text"
+      href="#main-content"
+      >Skip to main content</a
+    >
+    <nav
+      class="fixed top-0 z-50 w-full border-b border-atelier-border/60 bg-atelier-canvas/80 backdrop-blur-xl"
+      aria-label="Primary"
+    >
+      <div
+        class="mx-auto flex max-w-[1920px] items-center justify-between px-6 py-5 md:px-8 md:py-6"
+      >
+        <a
+          href="index.html"
+          class="font-serif text-xl font-semibold tracking-tight text-atelier-text md:text-2xl"
+          >Atelier Meridian</a
+        >
+        <div
+          class="absolute left-1/2 hidden -translate-x-1/2 md:flex md:items-center md:gap-10"
+        >
+          <a
+            href="collection.html"
+            class="border-b border-atelier-accent-deep pb-1 font-serif text-sm tracking-tight text-atelier-text"
+            aria-current="page"
+            >Collections</a
+          >
+          <a
+            href="#heritage"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Archive</a
+          >
+          <a
+            href="#journal"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Journal</a
+          >
+          <a
+            href="collection.html"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Shop</a
+          >
+        </div>
+        <div class="flex items-center gap-5 text-atelier-accent-deep md:gap-6">
+          <button
+            type="button"
+            class="transition-transform hover:text-atelier-text active:scale-95"
+            aria-label="Search (unavailable)"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >search</span
+            >
+          </button>
+          <a
+            href="cart.html"
+            class="relative inline-flex transition-transform hover:text-atelier-text active:scale-95"
+            aria-label="Shopping bag, cart"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >shopping_bag</span
+            >
+            <span
+              data-cart-count
+              class="absolute -right-2 -top-1 flex min-h-[1.125rem] min-w-[1.125rem] items-center justify-center rounded-full bg-atelier-accent px-1 text-[10px] font-semibold text-white"
+              >0</span
+            >
+          </a>
+        </div>
+      </div>
+      <div
+        class="mx-auto flex max-w-[1920px] justify-center gap-8 border-t border-atelier-border/40 py-3 font-serif text-sm md:hidden"
+      >
+        <a href="collection.html" class="text-atelier-text">Collections</a>
+        <a href="collection.html" class="text-atelier-text">Shop</a>
+        <a href="cart.html" class="text-atelier-text">Cart</a>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section
+        class="relative flex min-h-screen items-center bg-atelier-canvas px-6 pb-16 pt-36 md:px-12 md:pb-24 md:pt-32 lg:px-20"
+        aria-labelledby="hero-heading"
+      >
+        <div
+          class="mx-auto grid w-full max-w-[1720px] grid-cols-1 items-center gap-12 md:grid-cols-12 md:gap-x-6 lg:gap-x-10 xl:gap-x-14"
+        >
+          <div
+            class="z-10 min-w-0 space-y-8 md:col-span-4 md:max-w-full md:pr-2 lg:pr-4"
+          >
+            <h1
+              id="hero-heading"
+              class="break-words font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-atelier-text hyphens-auto sm:text-5xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl [overflow-wrap:anywhere]"
+            >
+              <span class="block">The Art of</span>
+              <span class="block font-normal italic">Essential&shy;ism</span>
+            </h1>
+            <p
+              class="max-w-sm text-lg leading-relaxed text-atelier-soft md:text-xl"
+            >
+              A curated dialogue between structure and fluidity. Elevated
+              staples for the discerning modern silhouette.
+            </p>
+            <div class="pt-2">
+              <a
+                href="collection.html"
+                class="inline-block rounded-lg bg-atelier-accent px-10 py-5 text-sm font-medium uppercase tracking-[0.1em] text-white shadow-lg shadow-atelier-accent/20 transition-opacity hover:opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-atelier-accent focus-visible:ring-offset-2 focus-visible:ring-offset-atelier-canvas"
+              >
+                Shop Collection
+              </a>
+            </div>
+          </div>
+          <div class="hidden md:block md:col-span-1" aria-hidden="true"></div>
+          <div
+            class="relative min-w-0 h-[520px] md:col-span-7 md:h-[870px]"
+          >
+            <img
+              alt="Editorial portrait for Atelier Meridian"
+              class="h-full w-full rounded-atelier object-cover shadow-2xl"
+              width="900"
+              height="1200"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkwCRTwgQk7NpeDEsB3oMp-lkyvMsrrTtThT7wpPXLCoH37XEP0dH7jqU-9OXcNvvM0f1qWJlxETOR7EXN4chSShggS_Ez4TxhhqVLJCbYI3jeCPJc1zADH10hqfgUS6LeblHJoPVIuTqQOB9IpAbv0KbqLqgGlsxsng7pxWvDxeKP1eftyCBZ64ko_bzvEf-LLZraxiSI_tTYnGQQO-YeH1IOj0uK_sZ9vwC_fr5RTkQVMe4exWaTFPeBL6CbpU_0RQP0yLitjO_p"
+            />
+            <div
+              class="absolute -bottom-8 -left-6 hidden w-40 rounded-lg bg-atelier-surface p-3 shadow-xl lg:block lg:w-48"
+            >
+              <img
+                alt="Merino wool texture detail"
+                class="h-52 w-full rounded object-cover md:h-64"
+                width="192"
+                height="256"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_P9hi52xUkoUeyBYzRR8gqdT9_kkY4FlA3kXqZA8mwOVrUTKoo_3ldl5YVP8Frpd_ATb_X7iPf711ayBLG5_YXl13MO95O_Es7sn12C1BTpzimQKnl50BrF3Gn9bQWUoH-6oluRcxbKflPsTqoxqgcYngwfKUVEe9iQUQYdOWji_mGxBNsNjsgfC0SbwsHVCQGLj3r7d-z6WOs5k3TBS0uJPGBeCSuOKxssDvOWBK5bIfZYzQJJmnjeesBCFTix7j3HXXAmZM_aPP"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Heritage quote -->
+      <section
+        id="heritage"
+        class="overflow-hidden bg-atelier-section py-24 text-center md:py-32"
+        aria-labelledby="heritage-heading"
+      >
+        <div class="mx-auto max-w-4xl px-6 md:px-8">
+          <span
+            id="heritage-heading"
+            class="mb-6 block text-[10px] font-bold uppercase tracking-[0.3em] text-atelier-accent-deep"
+          >
+            Heritage &amp; Craft
+          </span>
+          <h2
+            class="font-serif text-3xl italic leading-relaxed text-atelier-text md:text-4xl"
+          >
+            &ldquo;Rooted in Scandinavian craftsmanship, designed for the
+            timeless wardrobe.&rdquo;
+          </h2>
+          <div
+            class="mx-auto mt-12 h-px w-12 bg-atelier-border"
+            aria-hidden="true"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Season's Essentials (JSON-driven) -->
+      <section
+        class="bg-atelier-canvas px-6 py-24 md:px-12 md:py-32 lg:px-20"
+        aria-labelledby="essentials-heading"
+      >
+        <div class="mx-auto max-w-[1720px]">
+          <div
+            class="mb-12 flex flex-col justify-between gap-6 sm:mb-20 sm:flex-row sm:items-end"
+          >
+            <div>
+              <h2
+                id="essentials-heading"
+                class="font-serif text-3xl font-semibold tracking-tight text-atelier-text md:text-4xl"
+              >
+                Season&rsquo;s Essentials
+              </h2>
+              <p class="mt-2 text-atelier-soft">
+                The foundation of a permanent wardrobe.
+              </p>
+            </div>
+            <a
+              href="collection.html"
+              class="self-start border-b border-atelier-border pb-1 text-sm font-semibold uppercase tracking-widest text-atelier-accent-deep transition-colors hover:border-atelier-accent-deep sm:self-auto"
+            >
+              View All
+            </a>
+          </div>
+          <div
+            id="featured-products"
+            class="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Editorial / Journal -->
+      <section
+        id="journal"
+        class="bg-atelier-surface py-24 md:py-32"
+        aria-labelledby="journal-heading"
+      >
+        <div
+          class="mx-auto grid max-w-[1720px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-20 md:px-12 lg:px-20"
+        >
+          <div
+            class="h-[400px] overflow-hidden rounded-atelier shadow-2xl md:h-[600px]"
+          >
+            <img
+              alt="Editorial moodboard"
+              class="h-full w-full object-cover"
+              width="800"
+              height="600"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3m_TlmrQLRH-4zCEEGi-8Tmu0msyYE5v5FRaySTLsvKyouI8jTN-XbIs4NS_WnSXRd2MGUep9tS_WUoypoMbhhpgVUMl4YQvXZlWLI7YllomqoDi3BG7qEnzBZLcs-V_8ryUullRBnlZfpRqN3m72Fu8Mr4ME7lqRvHdDJYMx5ErLbEQ0X8LZxILScMGeX4TN4x9XaVTH8B_iBVMUd29SRhyk6uDXAp620rMVc2ldLfMuJfaFMQiDgG1L-T6bwZVri7wEcWSEMDvE"
+            />
+          </div>
+          <div class="space-y-8 md:space-y-10">
+            <span
+              class="text-xs font-bold uppercase tracking-[0.4em] text-atelier-accent-deep"
+              >The Meridian Journey</span
+            >
+            <h2
+              id="journal-heading"
+              class="font-serif text-4xl font-semibold leading-tight text-atelier-text md:text-5xl"
+            >
+              Conversations on <br />
+              Quiet Luxury
+            </h2>
+            <p class="max-w-lg text-lg leading-relaxed text-atelier-soft">
+              Subscribe to receive exclusive insights into our seasonal
+              inspirations, craftsmanship techniques, and early access to archival
+              releases.
+            </p>
+            <form
+              class="flex max-w-md flex-col gap-6"
+              action="#"
+              onsubmit="return false;"
+            >
+              <div class="relative">
+                <label class="sr-only" for="newsletter-email">Email</label>
+                <input
+                  id="newsletter-email"
+                  type="email"
+                  placeholder="Email Address"
+                  class="w-full border-0 border-b border-atelier-border bg-transparent py-4 text-atelier-text outline-none placeholder:text-atelier-muted/70 focus:border-atelier-accent focus:ring-0"
+                  autocomplete="email"
+                />
+              </div>
+              <button
+                type="submit"
+                class="group flex items-center gap-4 self-start text-xs font-bold uppercase tracking-[0.2em] text-atelier-accent-deep"
+              >
+                Subscribe
+                <span
+                  class="material-symbols-outlined text-base transition-transform group-hover:translate-x-2"
+                  aria-hidden="true"
+                  >east</span
+                >
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="mt-12 w-full bg-atelier-elevated"
+      role="contentinfo"
+    >
+      <div
+        class="mx-auto grid max-w-[1920px] grid-cols-1 gap-12 px-8 py-16 md:grid-cols-4 md:gap-12 md:py-20"
+      >
+        <div class="space-y-6">
+          <div class="font-serif text-lg font-bold text-atelier-text">
+            Atelier Meridian
+          </div>
+          <p class="text-sm leading-relaxed tracking-wide text-atelier-accent-deep/70">
+            Refined essentials for a timeless wardrobe. Crafted with precision
+            in our Northern European studios.
+          </p>
+        </div>
+        <div class="flex flex-col gap-4">
+          <span
+            class="mb-2 text-xs font-bold uppercase tracking-widest text-atelier-text"
+            >Shop</span
+          >
+          <a
+            href="collection.html"
+            class="text-xs uppercase tracking-widest text-atelier-accent-deep/70 underline-offset-4 transition-opacity hover:opacity-100 hover:underline"
+            >The Collection</a
+          >
+          <a
+            href="#heritage"
+            class="text-xs uppercase tracking-widest text-atelier-accent-deep/70 underline-offset-4 transition-opacity hover:opacity-100 hover:underline"
+            >Archive</a
+          >
+          <a
+            href="#journal"
+            class="text-xs uppercase tracking-widest text-atelier-accent-deep/70 underline-offset-4 transition-opacity hover:opacity-100 hover:underline"
+            >Journal</a
+          >
+        </div>
+        <div class="flex flex-col gap-4">
+          <span
+            class="mb-2 text-xs font-bold uppercase tracking-widest text-atelier-text"
+            >Service</span
+          >
+          <span class="text-xs uppercase tracking-widest text-atelier-accent-deep/70"
+            >Shipping</span
+          >
+          <span class="text-xs uppercase tracking-widest text-atelier-accent-deep/70"
+            >Sustainability</span
+          >
+          <span class="text-xs uppercase tracking-widest text-atelier-accent-deep/70"
+            >Help</span
+          >
+        </div>
+        <div class="flex flex-col gap-6">
+          <span
+            class="mb-2 text-xs font-bold uppercase tracking-widest text-atelier-text"
+            >Contact</span
+          >
+          <p class="text-xs uppercase tracking-widest text-atelier-accent-deep/70">
+            Stockholm, Sweden
+          </p>
+          <div class="flex gap-6 text-atelier-accent-deep" aria-hidden="true">
+            <span class="material-symbols-outlined cursor-default">public</span>
+            <span class="material-symbols-outlined cursor-default">mail</span>
+          </div>
+        </div>
+      </div>
+      <div
+        class="border-t border-atelier-accent-deep/10 px-8 py-8 text-center"
+      >
+        <p
+          class="text-[10px] font-sans uppercase italic tracking-widest text-atelier-accent-deep/50"
+        >
+          © 2024 Atelier Meridian
+        </p>
+      </div>
+    </footer>
+    <script src="js/home.mjs" type="module"></script>
+  </body>
+</html>

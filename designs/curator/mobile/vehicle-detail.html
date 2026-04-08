@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b4c5ff",
+                    "on-secondary-fixed-variant": "#003ea8",
+                    "surface-container-low": "#f2f4f6",
+                    "on-tertiary-fixed": "#151c27",
+                    "secondary-fixed": "#dbe1ff",
+                    "tertiary-fixed": "#dce2f3",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "secondary-container": "#316bf3",
+                    "on-background": "#191c1e",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "tertiary": "#0d1520",
+                    "inverse-primary": "#aec8f0",
+                    "on-primary": "#ffffff",
+                    "surface": "#f8f9fb",
+                    "on-tertiary-container": "#89909f",
+                    "tertiary-container": "#222935",
+                    "primary-fixed-dim": "#aec8f0",
+                    "outline-variant": "#c4c6cf",
+                    "inverse-on-surface": "#f0f1f3",
+                    "surface-container": "#edeef0",
+                    "on-tertiary-fixed-variant": "#404754",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#466083",
+                    "secondary": "#0051d5",
+                    "surface-variant": "#e1e2e4",
+                    "primary-container": "#0b2a4a",
+                    "on-primary-fixed": "#001c38",
+                    "on-secondary-fixed": "#00174b",
+                    "primary": "#00152d",
+                    "surface-bright": "#f8f9fb",
+                    "on-secondary-container": "#fefcff",
+                    "outline": "#74777f",
+                    "on-primary-container": "#7892b7",
+                    "on-primary-fixed-variant": "#2d486a",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e1e2e4",
+                    "inverse-surface": "#2e3132",
+                    "primary-fixed": "#d3e4ff",
+                    "on-surface-variant": "#43474e",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e7e8ea",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d9dadc",
+                    "background": "#f8f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(25, 28, 30, 0) 0%, rgba(25, 28, 30, 0.4) 100%);
+        }
+        .cta-gradient {
+            background: linear-gradient(135deg, #0051d5 0%, #316bf3 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">arrow_back</span>
+</button>
+<span class="text-xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50 font-manrope tracking-tight">PRECISION</span>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">shopping_bag</span>
+</button>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="relative w-full aspect-[16/9] overflow-hidden">
+<img alt="Vanguard GT-S" class="w-full h-full object-cover" data-alt="high-performance sleek navy blue sports car parked on a minimalist concrete platform with dramatic architectural lighting and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_2R7usMDmQylahSkeZPDm9QPpe8Y4gf6alz-Tb4G4QOkpFo_ojPAoVh3QgHFRKtv9Ewnlfv_L8rSG-n3_VjvJKXWOggs8SknNJEEAB9974TzM2JNupnqDHhjX03A45cDzPq1LjwKSoHZKSGAC3FX0T2xF6LZtW1Rsfw3aIbrYLSxiUSxPMcFMuwvWPEfjQ6SERg4OwdzUw9-VJPzOM8OobJSn8018e7iZ2DX3i-rFrQ_1AHS_irqBr0e0Lv2_Le3R3rdHaZxRxw"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-4 left-6">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase font-label">New Arrival</span>
+</div>
+</section>
+<!-- Vehicle Identity -->
+<section class="px-6 py-8 bg-surface-container-lowest">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="text-on-surface-variant font-medium text-sm mb-1 uppercase tracking-wider">2024</p>
+<h1 class="text-4xl font-headline font-extrabold text-primary tracking-tighter">Vanguard GT-S</h1>
+</div>
+</div>
+<p class="text-3xl font-headline font-bold text-secondary mt-4">$184,500</p>
+<!-- Actions -->
+<div class="flex flex-col gap-3 mt-8">
+<button class="cta-gradient text-white font-bold py-4 px-6 rounded-xl shadow-lg shadow-secondary/20 flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add_shopping_cart</span>
+                    Add to Cart (Demo)
+                </button>
+<button class="bg-surface-container-high text-on-surface font-semibold py-4 px-6 rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">calendar_month</span>
+                    Schedule Private View
+                </button>
+</div>
+</section>
+<!-- Specs Grid -->
+<section class="px-6 py-10 bg-surface-container-low">
+<h2 class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase mb-6">Performance Matrix</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-xl">
+<span class="material-symbols-outlined text-secondary-container mb-2">speed</span>
+<p class="text-[10px] text-on-surface-variant uppercase font-semibold">0-60 MPH</p>
+<p class="text-xl font-headline font-bold text-primary">2.8s</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl">
+<span class="material-symbols-outlined text-secondary-container mb-2">bolt</span>
+<p class="text-[10px] text-on-surface-variant uppercase font-semibold">Power</p>
+<p class="text-xl font-headline font-bold text-primary">640 HP</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl">
+<span class="material-symbols-outlined text-secondary-container mb-2">settings_input_component</span>
+<p class="text-[10px] text-on-surface-variant uppercase font-semibold">Drivetrain</p>
+<p class="text-xl font-headline font-bold text-primary">AWD</p>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl">
+<span class="material-symbols-outlined text-secondary-container mb-2">earth_engine</span>
+<p class="text-[10px] text-on-surface-variant uppercase font-semibold">Engine</p>
+<p class="text-xl font-headline font-bold text-primary">4.0L V8</p>
+</div>
+</div>
+</section>
+<!-- Technical Curations -->
+<section class="px-6 py-10 bg-surface">
+<h2 class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase mb-6">Technical Curations</h2>
+<div class="space-y-4">
+<div class="border-b border-outline-variant/20 pb-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-primary">Performance Heritage</h3>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<ul class="text-sm text-on-surface-variant space-y-2">
+<li class="flex justify-between"><span>Active Aero Wing</span><span class="text-primary font-medium">Carbon Fiber</span></li>
+<li class="flex justify-between"><span>Exhaust System</span><span class="text-primary font-medium">Titanium Sport</span></li>
+</ul>
+</div>
+<div class="border-b border-outline-variant/20 pb-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-primary">Bespoke Interior</h3>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+<ul class="text-sm text-on-surface-variant space-y-2">
+<li class="flex justify-between"><span>Seat Material</span><span class="text-primary font-medium">Aniline Leather</span></li>
+<li class="flex justify-between"><span>Trim Inlays</span><span class="text-primary font-medium">Open-pore Walnut</span></li>
+</ul>
+</div>
+<div class="pb-4">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-bold text-primary">Advanced Dynamics</h3>
+<span class="material-symbols-outlined text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Availability -->
+<section class="px-6 py-10 bg-surface-container-low">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-[10px] font-bold tracking-[0.2em] text-on-surface-variant uppercase">Location &amp; Availability</h2>
+<span class="text-xs font-semibold text-secondary flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+                    Available Now
+                </span>
+</div>
+<div class="rounded-2xl overflow-hidden shadow-sm relative h-48 mb-4">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="stylized minimalist map of a coastal metropolitan area with navy blue water and light grey land masses" data-location="Miami" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD76LoJOqXO1atsbdw3ErR9T5UN-wVc_OUi6GRYlhcv7cp2zcUQnOjP0nfqBKixV1KclwQvaOj4fcnG2DldbZscq7K9qhq9i-bpbKosoPCtCPtfGURce6QddjKL3qhzce8OZTyWcFaoeTY0ulidaasHB2IGBJ-ZJFZmmo4zNp3wyYHg5ZjAvHD2LdlDIju2bvqx5LbIA0-19N9gRFpc7rnRLjfGb8zhoTdrF7brXUikdmeHmer1pXWwk4FUxIBX0EA4tWXcopozQ"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="font-bold text-primary">Apex Boutique — Miami South</p>
+<p class="text-xs text-on-surface-variant">902 Brickell Key Dr, Miami, FL 33131</p>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full border-t border-slate-200 dark:border-slate-800 flex flex-col items-center text-center p-12 space-y-4">
+<p class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400">© 2024 Precision Curator Automotive. For demonstration purposes only.</p>
+<div class="flex gap-4">
+<a class="font-inter text-xs text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Privacy Policy</a>
+<a class="font-inter text-xs text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Terms of Service</a>
+<a class="font-inter text-xs text-slate-500 dark:text-slate-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors" href="#">Cookie Settings</a>
+</div>
+</footer>
+<!-- FAB Suppression Logic: Not rendered for detail screen per instructions -->
+</body></html>

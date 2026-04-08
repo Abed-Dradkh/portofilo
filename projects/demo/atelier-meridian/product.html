@@ -1,0 +1,149 @@
+<!doctype html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product | Atelier Meridian</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "atelier-canvas": "#FBF9F6",
+              "atelier-surface": "#FFFFFF",
+              "atelier-elevated": "#EFEEEB",
+              "atelier-section": "#F5F3F0",
+              "atelier-text": "#1C1C1C",
+              "atelier-muted": "#6B6B6B",
+              "atelier-soft": "#4D453C",
+              "atelier-accent": "#8B7355",
+              "atelier-accent-deep": "#715B3E",
+              "atelier-border": "#E8E4DE",
+              "atelier-card": "#EFEEEB",
+            },
+            fontFamily: {
+              serif: ['"Noto Serif"', "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+            borderRadius: { atelier: "0.75rem" },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+        font-size: 1.5rem;
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen bg-atelier-canvas font-sans text-atelier-text antialiased"
+  >
+    <a
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-atelier-surface focus:px-4 focus:py-2"
+      href="#main-content"
+      >Skip to main content</a
+    >
+    <nav
+      class="fixed top-0 z-50 w-full border-b border-atelier-border/60 bg-atelier-canvas/80 backdrop-blur-xl"
+      aria-label="Primary"
+    >
+      <div
+        class="mx-auto flex max-w-[1920px] items-center justify-between px-6 py-5 md:px-8 md:py-6"
+      >
+        <a
+          href="index.html"
+          class="font-serif text-xl font-semibold tracking-tight text-atelier-text md:text-2xl"
+          >Atelier Meridian</a
+        >
+        <div
+          class="absolute left-1/2 hidden -translate-x-1/2 md:flex md:items-center md:gap-10"
+        >
+          <a
+            href="collection.html"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Collections</a
+          >
+          <a
+            href="index.html#heritage"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Archive</a
+          >
+          <a
+            href="index.html#journal"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Journal</a
+          >
+          <a
+            href="collection.html"
+            class="font-serif text-sm tracking-tight text-atelier-accent-deep/60 transition-colors hover:text-atelier-text"
+            >Shop</a
+          >
+        </div>
+        <div class="flex items-center gap-5 text-atelier-accent-deep md:gap-6">
+          <button
+            type="button"
+            class="transition-transform hover:text-atelier-text active:scale-95"
+            aria-label="Search (unavailable)"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >search</span
+            >
+          </button>
+          <a
+            href="cart.html"
+            class="relative inline-flex transition-transform hover:text-atelier-text active:scale-95"
+            aria-label="Shopping bag, cart"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >shopping_bag</span
+            >
+            <span
+              data-cart-count
+              class="absolute -right-2 -top-1 flex min-h-[1.125rem] min-w-[1.125rem] items-center justify-center rounded-full bg-atelier-accent px-1 text-[10px] font-semibold text-white"
+              >0</span
+            >
+          </a>
+        </div>
+      </div>
+      <div
+        class="mx-auto flex max-w-[1920px] justify-center gap-8 border-t border-atelier-border/40 py-3 font-serif text-sm md:hidden"
+      >
+        <a href="collection.html" class="text-atelier-text">Collections</a>
+        <a href="cart.html" class="text-atelier-text">Cart</a>
+      </div>
+    </nav>
+    <main
+      id="main-content"
+      class="mx-auto max-w-6xl px-6 pb-16 pt-32 md:px-8 md:pt-36"
+    >
+      <p
+        id="product-status"
+        class="mb-8 text-atelier-muted"
+        role="status"
+        hidden
+      ></p>
+      <div id="product-root"></div>
+    </main>
+    <footer
+      class="border-t border-atelier-accent-deep/10 bg-atelier-elevated py-10 text-center"
+    >
+      <a
+        href="index.html"
+        class="text-sm text-atelier-accent underline underline-offset-2"
+        >Back to home</a
+      >
+    </footer>
+    <script src="js/product.mjs" type="module"></script>
+  </body>
+</html>

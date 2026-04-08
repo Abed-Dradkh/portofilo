@@ -13,7 +13,7 @@ Mock e-commerce experience. Fictional inventory only.
 - `/demo/automotive/inventory.html`
 - `/demo/automotive/vehicle.html?id=<id>`
 
-After changing `vite.config.js`, restart `npm run dev`. Vite’s `publicDir` is set to `projects/`, so this demo is served from `projects/demo/automotive/`. The dev server maps `/demo/automotive/` to that `index.html` so you do not get the main site’s root `index.html` by mistake.
+After changing `vite.config.js`, restart `npm run dev`. Vite’s `publicDir` is set to `projects/`, so this demo is served from `projects/demo/automotive/`. The dev server plugin `demo-directory-index` maps `/demo/automotive/` to that `index.html` so you do not get the main site’s root `index.html` by mistake.
 
 ## Images
 

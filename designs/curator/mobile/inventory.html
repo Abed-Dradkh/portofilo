@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Browse Inventory | CURATOR</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#191c1e",
+                    "primary-container": "#0b2a4a",
+                    "on-primary-container": "#7892b7",
+                    "on-tertiary-fixed-variant": "#404754",
+                    "on-tertiary-fixed": "#151c27",
+                    "surface-container-highest": "#e1e2e4",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "on-secondary-container": "#fefcff",
+                    "outline": "#74777f",
+                    "on-surface-variant": "#43474e",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#316bf3",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d9dadc",
+                    "on-primary-fixed-variant": "#2d486a",
+                    "primary-fixed-dim": "#aec8f0",
+                    "surface-tint": "#466083",
+                    "on-background": "#191c1e",
+                    "inverse-primary": "#aec8f0",
+                    "on-secondary-fixed": "#00174b",
+                    "on-error": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "surface-bright": "#f8f9fb",
+                    "tertiary": "#0d1520",
+                    "on-tertiary-container": "#89909f",
+                    "surface-variant": "#e1e2e4",
+                    "surface": "#f8f9fb",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#dce2f3",
+                    "inverse-surface": "#2e3132",
+                    "primary": "#00152d",
+                    "primary-fixed": "#d3e4ff",
+                    "inverse-on-surface": "#f0f1f3",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#222935",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e7e8ea",
+                    "on-primary-fixed": "#001c38",
+                    "on-secondary-fixed-variant": "#003ea8",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8f9fb",
+                    "secondary-fixed": "#dbe1ff",
+                    "outline-variant": "#c4c6cf",
+                    "secondary-fixed-dim": "#b4c5ff",
+                    "secondary": "#0051d5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(11, 42, 74, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background font-body text-on-surface">
+<!-- TopNavBar Execution from JSON -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none no-border transition-colors duration-300">
+<div class="flex justify-between items-center px-6 py-4 max-w-screen-2xl mx-auto">
+<span class="text-2xl font-black tracking-tighter text-slate-900 dark:text-white font-headline">CURATOR</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-headline font-bold tracking-tight text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1" href="#">Inventory</a>
+<a class="font-headline font-bold tracking-tight text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">About Demo</a>
+<button class="bg-gradient-to-br from-secondary to-secondary-container text-white px-5 py-2 rounded-lg font-bold scale-95 active:opacity-80 transition-transform">Browse Cars</button>
+</div>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-12 px-6 max-w-md mx-auto">
+<!-- Header Section -->
+<section class="mb-8">
+<h1 class="text-4xl font-headline font-extrabold tracking-tight text-primary mb-2">Browse Inventory</h1>
+<p class="text-on-surface-variant text-sm">Discover our curated selection of high-performance and luxury vehicles.</p>
+</section>
+<!-- Horizontal Filter Chips (Touch Optimized) -->
+<section class="mb-8 -mx-6 px-6 overflow-x-auto no-scrollbar flex items-center gap-3">
+<button class="flex items-center gap-2 bg-primary text-white px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap">
+<span class="material-symbols-outlined text-sm">tune</span>
+                Filters
+            </button>
+<div class="w-px h-6 bg-outline-variant/30 shrink-0"></div>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap">NEW ARRIVALS</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap">ELECTRIC</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap">CERTIFIED</span>
+<span class="bg-surface-container-high text-on-surface-variant px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap">SUV</span>
+</section>
+<!-- Results Info -->
+<div class="flex justify-between items-center mb-6">
+<span class="text-sm font-medium text-on-surface-variant">24 Vehicles Available</span>
+<div class="flex items-center gap-1 text-sm font-semibold text-secondary">
+                Sort: Newest
+                <span class="material-symbols-outlined text-base">expand_more</span>
+</div>
+</div>
+<!-- 1-Column Vehicle Stack -->
+<div class="space-y-6">
+<!-- Vehicle Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow group active:scale-[0.98] transition-transform">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img alt="Luxury Sports Coupe" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern high-performance sports coupe in metallic silver parked in a minimalist concrete architectural space with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwDY8abw44AoV59pUhHCpnJfrrs4GgpQher3-AJ7KfM1iyuID74vV0gP5fMzmWonapI7XEW7aWfIyQZSQXISQ_xjAI_2IJt4AEspGTJpZ7uKXWiCAUBklwhti4-lzxz3HFu0N7xiFU3waJhns_8aHz9UXmtmyZudtNfl-y3NPokBHt4GZCoSrhWpsheZBjvIQJpsq8b7hvPUGbFu4xF_FmxCPBMOwYH3UH8r0QG0E1-lrLe0rEpjkTIMBrEwP7PTYhdHe7eA2c-A"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm p-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+</div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="text-[10px] font-bold tracking-widest text-secondary-container uppercase mb-1 block">LIMITED EDITION</span>
+<h2 class="text-xl font-headline font-bold text-primary">Aura GT-S Prestige</h2>
+</div>
+<span class="text-xl font-headline font-extrabold text-primary">$124,500</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant text-xs font-medium mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">speed</span>
+                            1,250 mi
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">settings_input_component</span>
+                            Automatic
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">ev_station</span>
+                            V8 Hybrid
+                        </div>
+</div>
+<button class="w-full bg-surface-container-high py-3 rounded-lg font-bold text-primary hover:bg-secondary-fixed transition-colors text-sm">
+                        View Details
+                    </button>
+</div>
+</article>
+<!-- Vehicle Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow group active:scale-[0.98] transition-transform">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img alt="Luxury SUV" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Sleek dark blue electric luxury SUV on a winding coastal road during sunset with warm orange lighting reflecting off the body" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1A1eoYL1VvrbPE681lLfonzxNKlT-N9ae1p2nNHnX3Wsk3oqcMQ8fQfXZ8M0BRaLBHA5gcnz27Dy9dJklPaCL_iVce4qQIj2XjCLuyYwfjI27C1ptFNpRxie-PEV6xliW-uD6VX4OIqUn4s6J2kpQqrFBmvrclCuiK8iFyHpXgQYwXDExgdEw-ub3cJO27rSRWxXjKWEoKassi-3kitiB67Q8xL0D0_u_Lbed22kmBQ9yUKl4EIXkXLZtDUR1K6MWy2W5e9nhhQ"/>
+<div class="absolute top-3 left-3 bg-secondary text-white px-3 py-1 rounded-full text-[10px] font-bold tracking-wider">
+                        CERTIFIED
+                    </div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-1 block">2024 MODEL</span>
+<h2 class="text-xl font-headline font-bold text-primary">Zephyr X-Over EV</h2>
+</div>
+<span class="text-xl font-headline font-extrabold text-primary">$89,900</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant text-xs font-medium mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">bolt</span>
+                            340 mi Range
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">group</span>
+                            7 Seats
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                            AWD
+                        </div>
+</div>
+<button class="w-full bg-surface-container-high py-3 rounded-lg font-bold text-primary hover:bg-secondary-fixed transition-colors text-sm">
+                        View Details
+                    </button>
+</div>
+</article>
+<!-- Vehicle Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow group active:scale-[0.98] transition-transform">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img alt="Classic Re-imagined" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up detail of a high-end vintage sports car grill and headlight in soft monochrome morning light with shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmx5I_nkN5hWsyKq7zQzqgIbiplVst4f5sbwTbskT00k5EL2ruYaVj7ZU6QtsPAwaAY9ctk9HgECZkVXgs3tqo5KMuyn_Wgub8fOXCfLFYnt6Cab8Qxbt9xW4NJuDWgkLdYW_efaT8W-bk4kXGnzrAzh9rkL8xpSaIQmK2c9F6nVttNXjZYpCodkrTWF83zW2SjNr7Yi_mSfsy5tQMo-4p0n6e0S9IjXzmU1owvJ4mkBzFdYBeb-TkIPL499wi_LxaCcs35Ei-SA"/>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mb-1 block">VINTAGE COLLECTION</span>
+<h2 class="text-xl font-headline font-bold text-primary">Legacy GT Roadster</h2>
+</div>
+<span class="text-xl font-headline font-extrabold text-primary">$210,000</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant text-xs font-medium mb-6">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">history</span>
+                            Restored
+                        </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">straighten</span>
+                            Pristine
+                        </div>
+</div>
+<button class="w-full bg-surface-container-high py-3 rounded-lg font-bold text-primary hover:bg-secondary-fixed transition-colors text-sm">
+                        View Details
+                    </button>
+</div>
+</article>
+</div>
+<!-- Floating Action Button for Filters (Mobile Contextual) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 z-40">
+<button class="flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-full shadow-2xl font-bold tracking-tight text-sm scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">filter_list</span>
+                Refine Selection
+            </button>
+</div>
+</main>
+<!-- Footer Execution from JSON -->
+<footer class="w-full mt-auto bg-slate-100 dark:bg-slate-900 tonal-shift">
+<div class="flex flex-col items-center py-12 px-8 space-y-4 font-['Inter'] text-sm tracking-wide">
+<div class="flex gap-6">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors" href="#">Contact</a>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-center leading-relaxed">
+                © 2024 Precision Curator Automotive Group. Demo Disclaimer: For portfolio representation only.
+            </p>
+</div>
+</footer>
+</body></html>

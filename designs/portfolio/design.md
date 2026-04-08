@@ -1,9 +1,8 @@
-```markdown
 # Design System Strategy: The Precision Monolith
 
 ## 1. Overview & Creative North Star
 **Creative North Star: The Precision Monolith**
-This design system moves away from the "template-heavy" look of typical engineering portfolios. Instead, it adopts the aesthetic of high-end architectural journals and premium fintech products. The goal is to present Abdel Rahman Dradkh not just as a coder, but as an architect of digital systems. 
+This design system moves away from the "template-heavy" look of typical engineering portfolios. Instead, it adopts the aesthetic of high-end architectural journals and premium fintech products. The goal is to present Abdel Rahman Dradkh not just as a coder, but as an architect of digital systems.
 
 The system breaks the rigid grid through **Intentional Asymmetry**. We utilize overlapping containers, generous "breathing room" (whitespace), and a high-contrast typography scale to create a rhythmic, editorial flow. By leaning into tonal depth rather than structural lines, the UI feels expansive and sophisticated.
 
@@ -13,8 +12,8 @@ The system breaks the rigid grid through **Intentional Asymmetry**. We utilize o
 The palette is rooted in deep, professional foundations with a "Technical Amber" accent to highlight precision.
 
 ### The "No-Line" Rule
-**Explicit Instruction:** Designers are prohibited from using 1px solid borders to define sections. 
-*   **Method:** Boundaries must be established through background color shifts. For example, a `surface-container-low` section should sit directly against a `surface` background. 
+**Explicit Instruction:** Designers are prohibited from using 1px solid borders to define sections.
+*   **Method:** Boundaries must be established through background color shifts. For example, a `surface-container-low` section should sit directly against a `surface` background.
 *   **Intent:** This creates a seamless, fluid experience that feels like a single cohesive canvas rather than a series of disconnected boxes.
 
 ### Surface Hierarchy & Nesting
@@ -57,7 +56,7 @@ We define hierarchy through **Tonal Layering** rather than traditional drop shad
 *   **Content:** Avoid dividers. Separate header and body text using the spacing scale (e.g., `24px` gap).
 
 ### The Language Switcher (Prominent)
-*   **Visuals:** A glassmorphic pill shape using `surface-variant` with 40% opacity. 
+*   **Visuals:** A glassmorphic pill shape using `surface-variant` with 40% opacity.
 *   **Typography:** Use `label-md` in Inter.
 *   **State:** The active language should be highlighted with the `tertiary` (Amber) color to ensure it is the most visible utility on the page.
 
@@ -96,4 +95,4 @@ We define hierarchy through **Tonal Layering** rather than traditional drop shad
 *   **Functional Accent:** `#e6c529` (Technical Amber)
 *   **Main Surface:** `#0b1326` (Deep Navy Charcoal)
 *   **Corner Radius:** `xl` (0.75rem) for main cards; `full` for tags.
-*   **Line Height:** 1.6 for body text to ensure high-end editorial readability.```
+*   **Line Height:** 1.6 for body text to ensure high-end editorial readability.
