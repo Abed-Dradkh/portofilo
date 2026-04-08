@@ -22,6 +22,7 @@ function automotiveDemoIndexMiddleware() {
 }
 
 export default defineConfig({
+  publicDir: "projects",
   plugins: [
     tailwindcss(),
     {
