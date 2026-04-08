@@ -1,0 +1,72 @@
+[
+  {
+    "id": "equinox-gts-2024",
+    "title": "Equinox GT-S",
+    "year": 2024,
+    "image": "images/01.jpg",
+    "price": 89400
+  },
+  {
+    "id": "vanguard-v8-2022",
+    "title": "Vanguard V8",
+    "year": 2022,
+    "image": "images/02.jpg",
+    "price": 112000
+  },
+  {
+    "id": "apex-titan-2023",
+    "title": "Apex Titan 1500",
+    "year": 2023,
+    "image": "images/03.jpg",
+    "price": 76250
+  },
+  {
+    "id": "volt-streamline-2024",
+    "title": "Volt Streamline",
+    "year": 2024,
+    "image": "images/04.jpg",
+    "price": 64900
+  },
+  {
+    "id": "heritage-gt-2021",
+    "title": "Heritage GT",
+    "year": 2021,
+    "image": "images/05.jpg",
+    "price": 145000
+  },
+  {
+    "id": "atlas-horizon-2023",
+    "title": "Atlas Horizon",
+    "year": 2023,
+    "image": "images/06.jpg",
+    "price": 58000
+  },
+  {
+    "id": "gran-turismo-s-2024",
+    "title": "Gran Turismo S",
+    "year": 2024,
+    "image": "images/07.jpg",
+    "price": 142500
+  },
+  {
+    "id": "evolution-x8-2023",
+    "title": "Evolution X-8",
+    "year": 2023,
+    "image": "images/08.jpg",
+    "price": 89900
+  },
+  {
+    "id": "voltage-gt-2024",
+    "title": "Voltage GT",
+    "year": 2024,
+    "image": "images/09.jpg",
+    "price": 210000
+  },
+  {
+    "id": "vanguard-gts-2024",
+    "title": "Vanguard GT-S",
+    "year": 2024,
+    "image": "images/10.jpg",
+    "price": 184500
+  }
+]
