@@ -1,4 +1,7 @@
 import "./style.css";
+import { inject } from "@vercel/analytics";
+
+inject();
 
 const navToggle = document.querySelector("#nav-toggle");
 const mobileNav = document.querySelector("#mobile-nav");
